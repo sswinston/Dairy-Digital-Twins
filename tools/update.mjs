@@ -1,13 +1,14 @@
-// 周更数据合并工具(网站 site/data/ 下的 news.json、prices.json)
+// 周更数据合并工具(网站 data/ 下的 news.json、prices.json)
 // 用法:
-//   node tools/update.mjs news   new-news.json     # {"digest":{"date","points":[]},"items":[{id,date,src,cat,title,url,sum,tags,impact}]}
+//   node tools/update.mjs news   new-news.json     # {"digest":{"date","points":[],"points_en":[]},"items":[{id,date,src,cat,title,url,sum,tags,impact,src_en,title_en,sum_en,impact_en}]}
+//      英文版网站显示 *_en 字段(没有时回退到中文);新资讯请同时写中英文
 //   node tools/update.mjs prices new-prices.json   # {"rows":[["YYYY-MM-DD","gdt","WMP",4321,"备注"]],"curve":{"asof","src","com":{"WMP":{"2027-01":4300}}}}
 //   node tools/update.mjs check                     # 只校验现有文件
 // 规则:字段不合法的条目会被拒绝并打印原因(整批不写入);资讯按 id 去重(新的覆盖旧的),只保留最近 80 条;
 //       价格按 日期+来源+品种 去重,不覆盖已有记录;每次写入 prices.json 时 rev +1(网页靠它把新价格并入各企业的价格库)。
 import fs from 'node:fs'
 import path from 'node:path'
-const D = path.join(path.dirname(new URL(import.meta.url).pathname), '..', 'site', 'data')
+const D = path.join(path.dirname(new URL(import.meta.url).pathname), '..', 'data')
 const NEWS = path.join(D, 'news.json'), PX = path.join(D, 'prices.json')
 const SRC = ['gdt', 'nzx', 'usda', 'mmo', 'eex', 'clal']
 const COM = ['WMP', 'SMP', 'Butter', 'AMF', 'BMP', 'Whey', 'WPC', 'WPC80', 'Lactose', 'Casein', 'MPC', 'Lactoferrin', 'Cheddar']
@@ -27,6 +28,7 @@ function checkItem(x, i) {
   for (const k of ['src', 'title', 'sum']) if (typeof x[k] !== 'string' || !x[k].trim() || x[k].length > (k === 'sum' ? 600 : 160)) e.push('第 ' + i + ' 条 ' + k + ' 缺失或过长')
   if (!/^https:\/\/[^\s"<>]+$/.test(x.url || '')) e.push('第 ' + i + ' 条链接必须是 https: ' + x.url)
   if (/mp\.weixin\.qq\.com/.test(x.url || '')) e.push('第 ' + i + ' 条来自微信公众号,不收录')
+  for (const k of ['title_en', 'sum_en', 'src_en', 'impact_en']) if (x[k] != null && (typeof x[k] !== 'string' || x[k].length > (k === 'sum_en' ? 900 : 200) || /[\u3400-\u9fff]/.test(x[k]))) e.push('第 ' + i + ' 条 ' + k + ' 不合法(须为英文,长度有限)')
   if (x.tags && !Array.isArray(x.tags)) e.push('第 ' + i + ' 条 tags 必须是数组')
   return e
 }
