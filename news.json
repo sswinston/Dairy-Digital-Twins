@@ -1,0 +1,132 @@
+{
+ "v": 1,
+ "asof": "2026-11-22",
+ "digest": {
+  "date": "2026-11-22",
+  "points": [
+   "GDT 连续两场「奶粉涨、乳脂跌」:11/17 场指数持平,全脂奶粉 4,081 美元/吨(+2.7%)、脱脂奶粉 4,187(+2.2%),黄油 4,205(−6.5%)、无水奶油 4,878(−8.2%)。",
+   "Fonterra 10/30 把 2026/27 预测奶价中值从 9.50 上调到 9.75 NZD/kgMS,区间收窄到 9.00–10.50,理由是奶粉需求改善、收奶量创纪录但合同已基本签满。",
+   "期货曲线(SGX-NZX,11/16):全脂奶粉到 2027 年 5 月前逐月走高(4,505),之后回落;黄油远月走高,2027 年 11 月 4,905。",
+   "中国:10 个主产省生鲜乳均价 3.11 元/公斤,同比 +3.0%;1–9 月奶酪、乳清进口额分别 +15.9%、+9.6%,包装牛奶进口量 −6.0%。",
+   "美国 USDA:WPC34 一年涨了约 87%(6,173 美元/吨),酸酪蛋白涨约 19%(10,472 美元/吨)。"
+  ]
+ },
+ "items": [
+  {
+   "id": "gdt-20261117",
+   "date": "2026-11-18",
+   "src": "UkrAgroConsult",
+   "cat": "price",
+   "title": "GDT 11 月 17 日场:指数持平,奶粉涨、乳脂跌",
+   "url": "https://ukragroconsult.com/en/news/gdt-dairy-price-index-remains-unchanged/",
+   "sum": "全脂奶粉 4,081 美元/吨(+2.7%),脱脂奶粉 4,187(+2.2%),黄油 4,205(−6.5%),无水奶油 4,878(−8.2%),乳糖 +0.8%,切达 −4.1%。成交 39.8 千吨,152 家买家。下一场 12 月 1 日。",
+   "tags": [
+    "WMP",
+    "SMP",
+    "Butter",
+    "AMF"
+   ],
+   "impact": "奶粉 ↑ 乳脂 ↓"
+  },
+  {
+   "id": "gdt-20261103",
+   "date": "2026-11-04",
+   "src": "DairyNews.today",
+   "cat": "price",
+   "title": "GDT 11 月 3 日场:指数上涨 3%,2 月以来最大涨幅",
+   "url": "https://dairynews.today/news/gdt_index_rises_3_as_milk_powders_gain_and_dairy_fats_fall_3057869.html",
+   "sum": "全脂奶粉 +5.9%,脱脂奶粉 +3.1%(2022 年 6 月以来最高),黄油 −4.7%,无水奶油 −3.2%,切达 +8.6%。中国买家占成交量 59%;乳脂类因主要出口国供应增加而走弱。",
+   "tags": [
+    "WMP",
+    "SMP",
+    "Butter",
+    "AMF"
+   ],
+   "impact": "奶粉 ↑ 乳脂 ↓"
+  },
+  {
+   "id": "nzx-curve-20261116",
+   "date": "2026-11-16",
+   "src": "SGX-NZX",
+   "cat": "price",
+   "title": "乳品期货曲线:全脂奶粉近高远低,黄油远月走高",
+   "url": "https://www.nzx.com/markets/nzx-dairy-derivatives/quotes/futures/WMP",
+   "sum": "全脂奶粉 Dec-26 4,190 → May-27 4,505 → Nov-27 3,740;脱脂奶粉 May-27 见顶 4,275 后回落;黄油 Jan-27 3,990 → Nov-27 4,905;无水奶油远月 5,850。已用于「价格情景」的远月曲线。",
+   "tags": [
+    "WMP",
+    "SMP",
+    "Butter",
+    "AMF"
+   ],
+   "impact": ""
+  },
+  {
+   "id": "fonterra-20261030",
+   "date": "2026-10-30",
+   "src": "Fonterra",
+   "cat": "nz",
+   "title": "Fonterra 上调 2026/27 预测奶价至 9.75 NZD/kgMS",
+   "url": "https://www.fonterra.com/cn/en/our-stories/media/fonterra-lifts-forecast-2026-27-farmgate-milk-price.html",
+   "sum": "中值 9.50 → 9.75,区间从 8.50–10.50 收窄到 9.00–10.50。最近两场 GDT 全脂、脱脂奶粉分别涨约 5% 和 7%,东南亚、中东、非洲和中国需求持续;收奶量创纪录,销售合同签约充足。",
+   "tags": [
+    "奶价"
+   ],
+   "impact": "奶价 ↑"
+  },
+  {
+   "id": "usda-20261113",
+   "date": "2026-11-13",
+   "src": "USDA Dairy Market News",
+   "cat": "global",
+   "title": "美国乳清蛋白和酪蛋白价格一年大涨",
+   "url": "https://www.ams.usda.gov/mnreports/dywweeklyreport.pdf",
+   "sum": "WPC34 约 6,173 美元/吨(2.80 美元/磅),比 2025 年 11 月(3,307)涨约 87%;酸酪蛋白 10,472 美元/吨,一年涨约 19%;乳清粉 1,753、乳糖 1,620。数据已在「价格情景」历史库。",
+   "tags": [
+    "WPC",
+    "Casein",
+    "Whey",
+    "Lactose"
+   ],
+   "impact": "蛋白 ↑"
+  },
+  {
+   "id": "moa-20261111",
+   "date": "2026-11-11",
+   "src": "农业农村部(中国金融信息网转载)",
+   "cat": "cn",
+   "title": "11 月第 1 周:主产省生鲜乳均价 3.11 元/公斤,同比 +3.0%",
+   "url": "https://www.cnfin.com/dz-lb/detail/20261111/4494090_1.html",
+   "sum": "内蒙古、河北等 10 个主产省生鲜乳平均价格 3.11 元/公斤,环比 +0.3%,同比 +3.0%(采集日 11 月 5 日)。",
+   "tags": [
+    "生鲜乳"
+   ],
+   "impact": "中国奶价 ↑"
+  },
+  {
+   "id": "bjnews-20261106",
+   "date": "2026-11-06",
+   "src": "新京报(东方财富转载)",
+   "cat": "cn",
+   "title": "进博观察:进口乳品分化,高端品类增长、包装牛奶洗牌",
+   "url": "https://finance.eastmoney.com/a/202611063925065763.html",
+   "sum": "1–9 月中国乳品进口额 96.9 亿美元;奶酪 9.2 亿美元(+15.9%),乳清 7.1 亿美元(+9.6%);包装牛奶 26.23 万吨(−6.02%)。国内生鲜乳价格在 2026 年 7 月出现 2021 年 8 月以来首次同比上涨。",
+   "tags": [
+    "Whey",
+    "奶酪",
+    "UHT"
+   ],
+   "impact": ""
+  },
+  {
+   "id": "yili-20260218",
+   "date": "2026-02-18",
+   "src": "Rural News Group",
+   "cat": "co",
+   "title": "Alex Turnbull 出任伊利大洋洲事业部 CEO",
+   "url": "https://www.ruralnewsgroup.co.nz/dairy-news/dairy-general-news/alex-turnbull-ceo-yili-oceania",
+   "sum": "前 Fonterra 高管 Alex Turnbull 被任命为伊利大洋洲事业部 CEO,负责伊利在新西兰的五家公司。",
+   "tags": [],
+   "impact": ""
+  }
+ ]
+}
