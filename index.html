@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dairy Digital Twin v1.8.8 · 乳品数字孪生</title><meta name="ddt-version" content="1.8.8"><meta name="ddt-built" content="2026-12-05 14:08">
+<title>Dairy Digital Twin v1.8.9 · 乳品数字孪生</title><meta name="ddt-version" content="1.8.9"><meta name="ddt-built" content="2026-12-05 22:45">
 <style>/* Dairy Digital Twin — plant-mimic look: drafting-paper canvas, ink lines,
    colour reserved for what flows. */
 :root{
@@ -712,7 +712,7 @@ details.srcnote>p{margin:6px 0 0}
 .st-pd.nom{fill:#fff}.st-pd.real{fill:#c3a6ff}
 .st-avg{stroke:rgba(95,224,192,.7);stroke-width:1.5;stroke-dasharray:3 3}
 .lg.st-nom{height:2px!important;background:#fff}.lg.st-real{height:0!important;border-top:2px dashed #c3a6ff;border-radius:0!important}.lg.st-avgl{height:0!important;border-top:2px dotted #5fe0c0;border-radius:0!important}
-@media (max-width:760px){.st-two{grid-template-columns:1fr}}
+@media (max-width:760px), (max-height:560px) and (pointer:coarse){.st-two{grid-template-columns:1fr}}
 /* 工艺全景(工厂配置默认视图) */
 .p3w{padding:0!important}
 .p3{max-width:1480px;margin:0 auto;padding:26px 28px 30px;color:#e9f0ee}
@@ -780,7 +780,7 @@ details.srcnote>p{margin:6px 0 0}
 @keyframes p3stir{0%,100%{transform:translateX(-6px)}50%{transform:translateX(6px)}}
 @keyframes p3cap{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.sep .disc,.churn .spin,.vat .stir,.conv .belt{animation:none}}
-@media (max-width:760px){.p3{padding:14px 12px 30px}.p3-head h1{font-size:24px}.p3-kpi{gap:14px;flex-wrap:wrap}.p3-kpi b{font-size:20px}.p3-bar{flex-wrap:wrap}.p3-stage{overflow-x:auto;height:62vh}#p3Svg{min-width:900px}.p3-foot{grid-template-columns:1fr}.p3-cap,.p3-steps{grid-column:1}.p3-card{position:fixed;left:12px;right:12px;bottom:12px;top:auto;width:auto;max-height:50vh}}
+@media (max-width:760px), (max-height:560px) and (pointer:coarse){.p3{padding:14px 12px 30px}.p3-head h1{font-size:24px}.p3-kpi{gap:14px;flex-wrap:wrap}.p3-kpi b{font-size:20px}.p3-bar{flex-wrap:wrap}.p3-stage{overflow-x:auto;height:62vh}#p3Svg{min-width:900px}.p3-foot{grid-template-columns:1fr}.p3-cap,.p3-steps{grid-column:1}.p3-card{position:fixed;left:12px;right:12px;bottom:12px;top:auto;width:auto;max-height:50vh}}
 /* 工艺全景 v2:逐台设备、可拖动、并联 */
 .p3-u{cursor:grab}.p3-u.dragging{cursor:grabbing}.p3-u .hit{fill:transparent}
 .p3-u.idle{opacity:.42}.p3-u.sel .front,.p3-u:hover .front{stroke:#5fe0c0}
@@ -854,7 +854,7 @@ details.srcnote>p{margin:6px 0 0}
 .px-seas span{font-size:11px;color:rgba(255,255,255,.45);margin-top:4px}
 .px-cur td{color:#5fe0c0}
 td.up{color:#5fe0c0}td.dn{color:#ff8a7a}
-@media (max-width:760px){.px-two{grid-template-columns:1fr}.fg-chart:has(#pxK){overflow-x:auto}#pxK{min-width:860px}}
+@media (max-width:760px), (max-height:560px) and (pointer:coarse){.px-two{grid-template-columns:1fr}.fg-chart:has(#pxK){overflow-x:auto}#pxK{min-width:860px}}
 /* 首页 · 产品组合分布 */
 .mc3-ctl{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .mc3-sw{display:inline-flex;align-items:center;gap:9px;border:0;background:none;color:rgba(255,255,255,.75);font:inherit;font-size:13.5px;cursor:pointer;padding:4px 2px}
@@ -868,7 +868,7 @@ td.up{color:#5fe0c0}td.dn{color:#ff8a7a}
 .mc3-lg i,.mc3-rows i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
 .mc3-rows{display:flex;flex-direction:column;gap:3px;margin-top:6px;font-size:12.5px;color:rgba(255,255,255,.75)}
 .mc3.mix .mc3-stage{height:clamp(420px,50vw,580px)}
-@media (max-width:760px){.mc3-lg{grid-template-columns:1fr}.mc3.mix .mc3-stage{height:408px}}
+@media (max-width:760px), (max-height:560px) and (pointer:coarse){.mc3-lg{grid-template-columns:1fr}.mc3.mix .mc3-stage{height:408px}}
 .mc3.mix .mc3-read{top:auto;bottom:16px;left:22px;right:22px}
 .mc3.mix .mc3-rows{flex-direction:row;flex-wrap:wrap;gap:4px 16px}
 .mc3-lg.one{grid-template-columns:1fr}
@@ -894,7 +894,7 @@ dialog.sheet-dlg .lg-short{padding:12px 14px;border-radius:12px;background:rgba(
 dialog.sheet-dlg .sd-foot{display:flex;justify-content:flex-end;gap:10px;padding:14px 28px 20px;border-top:1px solid rgba(255,255,255,.06);margin:0}
 dialog.contact{width:min(520px,calc(100vw - 32px))}
 .ct-list{display:grid;grid-template-columns:110px 1fr;gap:10px 14px;margin:14px 0 0}.ct-list dt{color:rgba(255,255,255,.5)}.ct-list dd{margin:0;color:#fff}.ct-list a{color:#7fe8cf}
-@media (max-width:760px){.top-util{order:2}.xl-bar{padding-right:6px}}
+@media (max-width:760px), (max-height:560px) and (pointer:coarse){.top-util{order:2}.xl-bar{padding-right:6px}}
 /* 每张图表 / 表格下方右侧的「导出 Excel」 */
 .xl-row{display:flex;justify-content:flex-end;margin:8px 0 2px}
 .xl-one{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:999px;border:1px solid rgba(95,224,192,.35);background:transparent;color:#9fe9d6;font-size:12px;line-height:1.2;cursor:pointer;transition:background .2s,border-color .2s}
@@ -955,10 +955,10 @@ dialog.sheet-dlg .ct-wrap{display:flex;flex-direction:column;min-height:0;overfl
 .ve-st span{display:flex;flex-direction:column;align-items:center;font-size:11.5px;color:rgba(255,255,255,.6)}
 .ve-st em{font-style:normal;font-family:var(--display);font-size:20px;font-weight:600;color:#fff;font-variant-numeric:tabular-nums}
 .ve-box:focus-visible,.ve-if:focus-visible,.ve-core:focus-visible{outline:2px solid #5fe0c0;outline-offset:2px}
-@media (max-width:760px){.pa-ar{display:none}.pa-box{flex:1 1 44%}.ve-row{grid-template-columns:1fr 1fr}.ve-row .ve-box:last-child:nth-child(3){grid-column:1/-1}.pa-row{grid-template-columns:24px 1fr auto;row-gap:4px}.pa-tag{grid-column:2;justify-self:start}.pa-main{grid-column:1/-1}.pa-v{grid-row:1;grid-column:3}}
+@media (max-width:760px), (max-height:560px) and (pointer:coarse){.pa-ar{display:none}.pa-box{flex:1 1 44%}.ve-row{grid-template-columns:1fr 1fr}.ve-row .ve-box:last-child:nth-child(3){grid-column:1/-1}.pa-row{grid-template-columns:24px 1fr auto;row-gap:4px}.pa-tag{grid-column:2;justify-self:start}.pa-main{grid-column:1/-1}.pa-v{grid-row:1;grid-column:3}}
 /* 手机竖屏(≤ 760px):单列排布,页面跟随屏幕宽度,不再按 1080px 桌面宽度缩小显示 */
 @media (max-width:1100px){#app{min-width:0}}
-@media (max-width:760px){
+@media (max-width:760px), (max-height:560px) and (pointer:coarse){
   html,body{height:auto!important;overflow-x:clip!important;overflow-y:visible!important}
   #app{display:block;height:auto;min-height:100vh;min-width:0}
   .work,.work.home,.work.fgmp,.work.inputs{display:block;height:auto;overflow:visible;padding:14px 12px 40px}
@@ -1029,12 +1029,21 @@ dialog.sheet-dlg .ct-wrap{display:flex;flex-direction:column;min-height:0;overfl
   .work.config .pane,.work.network .pane{min-height:60vh}
   /* 工厂矩阵 / 乳固体网络:画布占屏幕 62% 高,工具条和图例移到画布外(上方 / 下方),不再遮挡 */
   .work.config .stage,.work.network .stage{display:flex;flex-direction:column;overflow:visible;height:auto!important;min-height:0}
-  .work.config .stage svg,.work.network .stage svg{order:2;height:62vh!important;min-height:62vh;flex:none;border-radius:12px}
+  .work.config .stage>svg,.work.network .stage>svg{order:2;height:62vh!important;min-height:62vh;flex:none;border-radius:12px}
   .work.config .stage .tools,.work.network .stage .tools{order:1;position:static;flex-wrap:wrap;gap:8px;padding:0 0 10px}
   .work.config .stage .legend,.work.network .stage .legend{order:3;position:static;max-width:none;margin:10px 0 0;background:transparent;border:0;padding:4px 2px;gap:8px 14px;font-size:12px}
   .work.config .stage .empty,.work.network .stage .empty{order:2}
   .soon-page{padding:20px}
   dialog{max-width:calc(100vw - 24px)}
+}
+
+/* 手机横屏(矮屏触屏):沿用上面的手机布局;奶季模型、工厂矩阵画布按屏高缩放,下方内容可以滑到 */
+@media (pointer:coarse){#mc3{touch-action:pan-y}}
+@media (max-height:560px) and (pointer:coarse){
+  .mc3-stage,.mc3.mix .mc3-stage{height:72vh!important;min-height:220px}
+  .work.config .stage>svg,.work.network .stage>svg{height:78vh!important;min-height:78vh}
+  .p3-stage{height:78vh}
+  #app:not(.is-home) .top{position:relative}   /* 横屏屏高有限:顶栏随页面滚走,不压住画布 */
 }
 </style></head>
 <body><div id="app"><header class="top" id="top"></header><main class="work" id="work"></main></div><dialog id="dlg"></dialog>
@@ -6723,7 +6732,7 @@ break;case"<bookViews":;case"<bookViews>":;case"</bookViews>":break;case"<workbo
 })(typeof self !== 'undefined' ? self : this)
 </script>
 <script>window.DDT_NEWS={"v":1,"digest":{"date":"2026-11-22","points":["GDT 连续两场「奶粉涨、乳脂跌」:11/17 场指数持平,全脂奶粉 4,081 美元/吨(+2.7%)、脱脂奶粉 4,187(+2.2%),黄油 4,205(−6.5%)、无水奶油 4,878(−8.2%)。","Fonterra 10/30 把 2026/27 预测奶价中值从 9.50 上调到 9.75 NZD/kgMS,区间收窄到 9.00–10.50,理由是奶粉需求改善、收奶量创纪录但合同已基本签满。","期货曲线(SGX-NZX,11/16):全脂奶粉到 2027 年 5 月前逐月走高(4,505),之后回落;黄油远月走高,2027 年 11 月 4,905。","中国:10 个主产省生鲜乳均价 3.11 元/公斤,同比 +3.0%;1–9 月奶酪、乳清进口额分别 +15.9%、+9.6%,包装牛奶进口量 −6.0%。","美国 USDA:WPC34 一年涨了约 87%(6,173 美元/吨),酸酪蛋白涨约 19%(10,472 美元/吨)。"],"points_en":["Two GDT events in a row of powders up, fats down: index flat on 17 Nov, WMP US$4,081/t (+2.7%), SMP 4,187 (+2.2%), butter 4,205 (−6.5%), AMF 4,878 (−8.2%).","On 30 Oct Fonterra raised its 2026/27 forecast midpoint from 9.50 to NZ$9.75/kgMS and narrowed the range to 9.00–10.50, citing better powder demand and record collection with sales largely contracted.","Futures (SGX-NZX, 16 Nov): WMP rises month by month to May 2027 (4,505) then eases; butter higher in deferred months, 4,905 in Nov 2027.","China: raw milk in 10 main provinces averaged CNY 3.11/kg, +3.0% y/y; cheese and whey import values for Jan–Sep +15.9% and +9.6%, packaged milk import volume −6.0%.","USDA: WPC34 up about 87% in a year (US$6,173/t), acid casein up about 19% (US$10,472/t)."]},"items":[{"id":"gdt-20261117","date":"2026-11-18","src":"UkrAgroConsult","cat":"price","title":"GDT 11 月 17 日场:指数持平,奶粉涨、乳脂跌","url":"https://ukragroconsult.com/en/news/gdt-dairy-price-index-remains-unchanged/","sum":"全脂奶粉 4,081 美元/吨(+2.7%),脱脂奶粉 4,187(+2.2%),黄油 4,205(−6.5%),无水奶油 4,878(−8.2%),乳糖 +0.8%,切达 −4.1%。成交 39.8 千吨,152 家买家。下一场 12 月 1 日。","tags":["WMP","SMP","Butter","AMF"],"impact":"奶粉 ↑ 乳脂 ↓","src_en":"UkrAgroConsult","title_en":"GDT 17 Nov: index flat, powders up, fats down","sum_en":"WMP US$4,081/t (+2.7%), SMP 4,187 (+2.2%), butter 4,205 (−6.5%), AMF 4,878 (−8.2%), lactose +0.8%, cheddar −4.1%. 39.8 thousand tonnes sold to 152 buyers. Next event 1 December.","impact_en":"Powders ↑ Fats ↓"},{"id":"gdt-20261103","date":"2026-11-04","src":"DairyNews.today","cat":"price","title":"GDT 11 月 3 日场:指数上涨 3%,2 月以来最大涨幅","url":"https://dairynews.today/news/gdt_index_rises_3_as_milk_powders_gain_and_dairy_fats_fall_3057869.html","sum":"全脂奶粉 +5.9%,脱脂奶粉 +3.1%(2022 年 6 月以来最高),黄油 −4.7%,无水奶油 −3.2%,切达 +8.6%。中国买家占成交量 59%;乳脂类因主要出口国供应增加而走弱。","tags":["WMP","SMP","Butter","AMF"],"impact":"奶粉 ↑ 乳脂 ↓","src_en":"DairyNews.today","title_en":"GDT 3 Nov: index up 3%, the biggest rise since February","sum_en":"WMP +5.9%, SMP +3.1% (highest since June 2022), butter −4.7%, AMF −3.2%, cheddar +8.6%. Chinese buyers took 59% of volume; milkfats weakened on rising supply from major exporters.","impact_en":"Powders ↑ Fats ↓"},{"id":"nzx-curve-20261116","date":"2026-11-16","src":"SGX-NZX","cat":"price","title":"乳品期货曲线:全脂奶粉近高远低,黄油远月走高","url":"https://www.nzx.com/markets/nzx-dairy-derivatives/quotes/futures/WMP","sum":"全脂奶粉 Dec-26 4,190 → May-27 4,505 → Nov-27 3,740;脱脂奶粉 May-27 见顶 4,275 后回落;黄油 Jan-27 3,990 → Nov-27 4,905;无水奶油远月 5,850。已用于「价格情景」的远月曲线。","tags":["WMP","SMP","Butter","AMF"],"impact":"","src_en":"SGX-NZX","title_en":"Futures curve: WMP high near, low far; butter higher in deferred months","sum_en":"WMP Dec-26 4,190 → May-27 4,505 → Nov-27 3,740; SMP peaks at 4,275 in May-27 then eases; butter Jan-27 3,990 → Nov-27 4,905; AMF deferred 5,850."},{"id":"fonterra-20261030","date":"2026-10-30","src":"Fonterra","cat":"nz","title":"Fonterra 上调 2026/27 预测奶价至 9.75 NZD/kgMS","url":"https://www.fonterra.com/cn/en/our-stories/media/fonterra-lifts-forecast-2026-27-farmgate-milk-price.html","sum":"中值 9.50 → 9.75,区间从 8.50–10.50 收窄到 9.00–10.50。最近两场 GDT 全脂、脱脂奶粉分别涨约 5% 和 7%,东南亚、中东、非洲和中国需求持续;收奶量创纪录,销售合同签约充足。","tags":["奶价"],"impact":"奶价 ↑","src_en":"Fonterra","title_en":"Fonterra lifts 2026/27 forecast milk price to NZ$9.75/kgMS","sum_en":"Midpoint 9.50 → 9.75, range narrowed from 8.50–10.50 to 9.00–10.50. WMP and SMP up about 5% and 7% over the last two GDT events, with steady demand from Southeast Asia, the Middle East, Africa and China; record collection and well-contracted sales.","impact_en":"Milk price ↑"},{"id":"usda-20261113","date":"2026-11-13","src":"USDA Dairy Market News","cat":"global","title":"美国乳清蛋白和酪蛋白价格一年大涨","url":"https://www.ams.usda.gov/mnreports/dywweeklyreport.pdf","sum":"WPC34 约 6,173 美元/吨(2.80 美元/磅),比 2025 年 11 月(3,307)涨约 87%;酸酪蛋白 10,472 美元/吨,一年涨约 19%;乳清粉 1,753、乳糖 1,620。数据已在「价格情景」历史库。","tags":["WPC","Casein","Whey","Lactose"],"impact":"蛋白 ↑","src_en":"USDA Dairy Market News","title_en":"US whey protein and casein prices up sharply over the year","sum_en":"WPC34 about US$6,173/t (US$2.80/lb), up about 87% from November 2025 (3,307); acid casein US$10,472/t, up about 19% in a year; whey 1,753, lactose 1,620.","impact_en":"Proteins ↑"},{"id":"moa-20261111","date":"2026-11-11","src":"农业农村部(中国金融信息网转载)","cat":"cn","title":"11 月第 1 周:主产省生鲜乳均价 3.11 元/公斤,同比 +3.0%","url":"https://www.cnfin.com/dz-lb/detail/20261111/4494090_1.html","sum":"内蒙古、河北等 10 个主产省生鲜乳平均价格 3.11 元/公斤,环比 +0.3%,同比 +3.0%(采集日 11 月 5 日)。","tags":["生鲜乳"],"impact":"中国奶价 ↑","src_en":"MARA (via China Finance Info)","title_en":"Week 1 of November: raw milk in main provinces averages CNY 3.11/kg, +3.0% y/y","sum_en":"Average raw milk price in 10 main provinces including Inner Mongolia and Hebei CNY 3.11/kg, +0.3% m/m, +3.0% y/y (collected 5 November).","impact_en":"China milk price ↑"},{"id":"bjnews-20261106","date":"2026-11-06","src":"新京报(东方财富转载)","cat":"cn","title":"进博观察:进口乳品分化,高端品类增长、包装牛奶洗牌","url":"https://finance.eastmoney.com/a/202611063925065763.html","sum":"1–9 月中国乳品进口额 96.9 亿美元;奶酪 9.2 亿美元(+15.9%),乳清 7.1 亿美元(+9.6%);包装牛奶 26.23 万吨(−6.02%)。国内生鲜乳价格在 2026 年 7 月出现 2021 年 8 月以来首次同比上涨。","tags":["Whey","奶酪","UHT"],"impact":"","src_en":"Beijing News (via East Money)","title_en":"CIIE watch: imported dairy diverging; premium categories growing, packaged milk reshuffling","sum_en":"China dairy imports Jan–Sep US$9.69 billion; cheese US$920 million (+15.9%), whey US$710 million (+9.6%); packaged milk 262,300 t (−6.02%). Domestic raw milk prices rose year on year in July 2026, the first time since August 2021."},{"id":"yili-20260218","date":"2026-02-18","src":"Rural News Group","cat":"co","title":"Alex Turnbull 出任伊利大洋洲事业部 CEO","url":"https://www.ruralnewsgroup.co.nz/dairy-news/dairy-general-news/alex-turnbull-ceo-yili-oceania","sum":"前 Fonterra 高管 Alex Turnbull 被任命为伊利大洋洲事业部 CEO,负责伊利在新西兰的五家公司。","tags":[],"impact":"","src_en":"Rural News Group","title_en":"Alex Turnbull named CEO of Yili Oceania","sum_en":"Former Fonterra executive Alex Turnbull has been appointed CEO of Yili Oceania, overseeing Yili's five New Zealand companies."}]};</script>
-<script>window.DDT_VERSION={"v":"1.8.8","built":"2026-12-05","dev":false,"log":[]};window.DDT_NS='ddt.demo.';window.DDT_PUBLIC=true;window.DDT_NZ={
+<script>window.DDT_VERSION={"v":"1.8.9","built":"2026-12-05","dev":false,"log":[]};window.DDT_NS='ddt.demo.';window.DDT_PUBLIC=true;window.DDT_NZ={
  "asOf": "2026-11-28",
  "milkPrice": {
   "unit": "NZD/kgMS",
@@ -10171,7 +10180,7 @@ break;case"<bookViews":;case"<bookViews>":;case"</bookViews>":break;case"<workbo
     S.needFit = false
     var xs = S.cfg.units.map(function (u) { return u.x }), ys = S.cfg.units.map(function (u) { return u.y })
     var x0 = Math.min.apply(null, xs), x1 = Math.max.apply(null, xs) + W, y0 = Math.min.apply(null, ys), y1 = Math.max.apply(null, ys) + H + 20
-    var sv = st.querySelector('svg') || st, mob = window.matchMedia && matchMedia('(max-width:760px)').matches, cw = sv.clientWidth || st.clientWidth, ch = sv.clientHeight || st.clientHeight, top0 = mob ? 16 : 48
+    var sv = st.querySelector('svg') || st, mob = window.matchMedia && matchMedia('(max-width:760px), (max-height:560px) and (pointer:coarse)').matches, cw = sv.clientWidth || st.clientWidth, ch = sv.clientHeight || st.clientHeight, top0 = mob ? 16 : 48
     var k = Math.min((cw - 40) / (x1 - x0), (ch - top0 - 42) / (y1 - y0), 1.3)
     S.view.k = Math.max(mob ? 0.12 : 0.3, k); S.view.x = 20 - x0 * S.view.k + (cw - 40 - (x1 - x0) * S.view.k) / 2; S.view.y = top0 - y0 * S.view.k + (mob ? Math.max(0, (ch - top0 - 20 - (y1 - y0) * S.view.k) / 2) : 0)
   }
@@ -11452,7 +11461,7 @@ break;case"<bookViews":;case"<bookViews>":;case"</bookViews>":break;case"<workbo
     w.innerHTML = (flow ? '' : '<div class="pane left" id="pal">' + renderPalette() + '</div>') +
       '<div class="stage"><svg id="svg"></svg><div class="tools">' + tools + '<button data-act="fit">适应窗口</button></div>' + legend() +
       '<div class="empty" id="empty">画布是空的。<br>从左侧组件库拖入第一个工厂单元。</div></div><div class="pane right" id="side"></div>'
-    bindStage(); if (window.matchMedia && matchMedia('(max-width:760px)').matches) fitView(); renderStage(); renderSide()   // 手机:每次进入都适应窗口
+    bindStage(); if (window.matchMedia && matchMedia('(max-width:760px), (max-height:560px) and (pointer:coarse)').matches) fitView(); renderStage(); renderSide()   // 手机:每次进入都适应窗口
   }
 
   /* ════════════════════════ events ════════════════════════ */
