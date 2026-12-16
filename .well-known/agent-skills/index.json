@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "dairy-market-data",
+      "type": "skill-md",
+      "description": "Read public dairy commodity prices, the SGX-NZX futures curve and weekly dairy market news from aidairy.co.nz, and explain the NZ farmgate milk price estimate.",
+      "url": "/.well-known/agent-skills/dairy-market-data/SKILL.md",
+      "digest": "sha256:ec645509bd9bd05eabc457d691adf53cf7f2f238cb181a532f1fd1cd63fd6a84"
+    }
+  ]
+}

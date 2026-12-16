@@ -1,0 +1,217 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Dairy Digital Twin public market data",
+    "version": "1.0.0",
+    "description": "Read-only JSON files published weekly by aidairy.co.nz: dairy commodity prices in USD per tonne and summarised dairy market news in English and Chinese. No authentication. Data comes from public sources (GDT, SGX-NZX, USDA Dairy Market News and others) and is for information only, not trading advice."
+  },
+  "servers": [
+    {
+      "url": "https://aidairy.co.nz"
+    }
+  ],
+  "paths": {
+    "/data/prices.json": {
+      "get": {
+        "operationId": "getPrices",
+        "summary": "Dairy commodity price history and futures curve",
+        "responses": {
+          "200": {
+            "description": "Price history",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Prices"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/news.json": {
+      "get": {
+        "operationId": "getNews",
+        "summary": "Weekly dairy market digest and news items",
+        "responses": {
+          "200": {
+            "description": "News",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/News"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Prices": {
+        "type": "object",
+        "properties": {
+          "asof": {
+            "type": "string",
+            "format": "date",
+            "description": "Date of the latest update"
+          },
+          "rows": {
+            "type": "array",
+            "description": "One price per row: [date, source, commodity, usd_per_t, note]",
+            "items": {
+              "type": "array",
+              "prefixItems": [
+                {
+                  "type": "string",
+                  "format": "date"
+                },
+                {
+                  "type": "string",
+                  "enum": [
+                    "gdt",
+                    "nzx",
+                    "usda",
+                    "mmo",
+                    "eex",
+                    "clal"
+                  ]
+                },
+                {
+                  "type": "string",
+                  "enum": [
+                    "WMP",
+                    "SMP",
+                    "Butter",
+                    "AMF",
+                    "BMP",
+                    "Whey",
+                    "WPC",
+                    "WPC80",
+                    "Lactose",
+                    "Casein",
+                    "MPC",
+                    "Lactoferrin",
+                    "Cheddar"
+                  ]
+                },
+                {
+                  "type": "number",
+                  "description": "USD per tonne"
+                },
+                {
+                  "type": "string"
+                }
+              ]
+            }
+          },
+          "curve": {
+            "type": "object",
+            "description": "SGX-NZX futures curve: com.{commodity}.{YYYY-MM} = USD/t",
+            "properties": {
+              "asof": {
+                "type": "string"
+              },
+              "src": {
+                "type": "string"
+              },
+              "com": {
+                "type": "object"
+              }
+            }
+          }
+        }
+      },
+      "News": {
+        "type": "object",
+        "properties": {
+          "asof": {
+            "type": "string",
+            "format": "date"
+          },
+          "digest": {
+            "type": "object",
+            "properties": {
+              "date": {
+                "type": "string"
+              },
+              "points": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "points_en": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "date": {
+                  "type": "string",
+                  "format": "date"
+                },
+                "cat": {
+                  "type": "string",
+                  "enum": [
+                    "price",
+                    "nz",
+                    "cn",
+                    "global",
+                    "co"
+                  ]
+                },
+                "src": {
+                  "type": "string"
+                },
+                "src_en": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "title_en": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "sum": {
+                  "type": "string"
+                },
+                "sum_en": {
+                  "type": "string"
+                },
+                "tags": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "impact": {
+                  "type": "string"
+                },
+                "impact_en": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

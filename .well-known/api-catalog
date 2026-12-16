@@ -1,0 +1,23 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://aidairy.co.nz/data/",
+      "service-desc": [
+        {
+          "href": "https://aidairy.co.nz/openapi.json",
+          "type": "application/openapi+json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://aidairy.co.nz/dairy-commodity-prices/",
+          "type": "text/html"
+        },
+        {
+          "href": "https://aidairy.co.nz/.well-known/agent-skills/dairy-market-data/SKILL.md",
+          "type": "text/markdown"
+        }
+      ]
+    }
+  ]
+}
