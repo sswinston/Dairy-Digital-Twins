@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>奶价预测 · 新西兰农场奶价测算模型 | 乳品数字孪生</title>
+<meta name="description" content="用 GDT 拍卖成交价、SGX-NZX 乳品期货和汇率,测算新西兰农场奶价(NZD/kg 乳固体),并与各机构公布的预测对照。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://aidairy.co.nz/zh/milk-price-forecast/">
+<link rel="alternate" hreflang="en" href="https://aidairy.co.nz/milk-price-forecast/"><link rel="alternate" hreflang="zh-CN" href="https://aidairy.co.nz/zh/milk-price-forecast/"><link rel="alternate" hreflang="x-default" href="https://aidairy.co.nz/milk-price-forecast/">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#0b1214">
+<meta property="og:type" content="article"><meta property="og:site_name" content="乳品数字孪生"><meta property="og:url" content="https://aidairy.co.nz/zh/milk-price-forecast/"><meta property="og:title" content="奶价预测 · 新西兰农场奶价测算模型 | 乳品数字孪生"><meta property="og:description" content="用 GDT 拍卖成交价、SGX-NZX 乳品期货和汇率,测算新西兰农场奶价(NZD/kg 乳固体),并与各机构公布的预测对照。"><meta property="og:image" content="https://aidairy.co.nz/og-image.png"><meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://aidairy.co.nz/og-image.png">
+<link rel="stylesheet" href="/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://aidairy.co.nz/zh/milk-price-forecast/","url":"https://aidairy.co.nz/zh/milk-price-forecast/","name":"奶价预测 · 新西兰农场奶价测算模型 | 乳品数字孪生","description":"用 GDT 拍卖成交价、SGX-NZX 乳品期货和汇率,测算新西兰农场奶价(NZD/kg 乳固体),并与各机构公布的预测对照。","inLanguage":"zh-CN","isPartOf":{"@id":"https://aidairy.co.nz/#site"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"乳品数字孪生","item":"https://aidairy.co.nz/zh/"},{"@type":"ListItem","position":2,"name":"奶价预测","item":"https://aidairy.co.nz/zh/milk-price-forecast/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"奶价用什么单位?","acceptedAnswer":{"@type":"Answer","text":"新西兰元每千克乳固体(NZD/kg MS),与新西兰乳企公布奶价的口径一致。"}},{"@type":"Question","name":"输入数据多久更新一次?","acceptedAnswer":{"@type":"Answer","text":"GDT 每月拍卖两次,期货每个交易日都有成交。平台的价格数据每周更新一次。"}},{"@type":"Question","name":"这是官方预测吗?","acceptedAnswer":{"@type":"Answer","text":"不是。这是公开透明的模型估算,供计划参考,与官方和银行的预测并列展示。"}}]}]}</script>
+</head>
+<body>
+<header class="top"><a class="brand" href="/zh/">乳品数字孪生</a><nav aria-label="功能介绍"><a href="/zh/milk-price-forecast/" aria-current="page">奶价预测</a><a href="/zh/product-mix-optimisation/">产品组合优化</a><a href="/zh/dairy-plant-digital-twin/">数位工厂</a><a href="/zh/dairy-commodity-prices/">乳品行情与中国进口成本</a></nav><a class="lang" href="/milk-price-forecast/" hreflang="en" lang="en">English</a></header>
+<main>
+<article>
+<h1>新西兰乳业奶价预测</h1>
+<p class="lead">农场奶价决定了加工企业每收一千克乳固体的成本。乳品数字孪生从大宗商品价格一侧把奶价重新算出来,在官方更新之前,就能看到当下的拍卖价和期货价对本季奶价意味着什么。</p>
+<a class="cta" href="/zh/#fgmp">打开奶价预测</a>
+<svg class="art" viewBox="0 0 480 180" aria-hidden="true" focusable="false"><polygon points="220,81 260,88 300,65 340,47 380,49 420,26 460,8 460,52 420,64 380,81 340,73 300,85 260,102 220,89" fill="rgba(95,224,192,.14)"/><polyline points="20,105 60,125 100,140 140,130 180,110 220,85" fill="none" stroke="#5fe0c0" stroke-width="3" stroke-linejoin="round"/><polyline points="220,85 260,95 300,75 340,60 380,65 420,45 460,30" fill="none" stroke="#5fe0c0" stroke-width="3" stroke-dasharray="6 6"/><line x1="220" y1="20" x2="220" y2="160" stroke="rgba(255,255,255,.18)"/></svg>
+<section><h2>测算方法</h2><ul><li>每千克乳固体折成一组参考产品:全脂奶粉、脱脂奶粉、黄油、无水奶油和酪乳粉。按可调权重混合两种情形——全脂流,以及脱脂流加乳脂流。</li><li>已经成交的月份取全球乳品贸易(GDT)月均价,之后的月份取 SGX-NZX 期货曲线。销售比收奶约晚一个月,所以价格窗口取 9 月到次年 8 月。</li><li>奶价估算 = Σ(产出 × 美元价格)× 汇率 − 加工成本,单位 NZD/kg 乳固体。</li></ul></section><section><h2>与各机构预测对照</h2><p>页面把加工企业和银行公布的预测区间与模型估算并排列出,并按开季、季中、季末分段统计历史预测的准确率,帮助判断季初的数字该信几分。</p></section><section><h2>对生产计划的意义</h2><p>奶款在优化之后才扣:扣奶款后利润 = 边际贡献 − 乳固体 × 奶价 − 运营费用;保本奶价 =(边际贡献 − 运营费用)÷ 乳固体。尽早看到奶价变化,就能判断本季的产品组合还能不能覆盖它。</p></section>
+<section class="faq"><h2>常见问题</h2><details><summary>奶价用什么单位?</summary><p>新西兰元每千克乳固体(NZD/kg MS),与新西兰乳企公布奶价的口径一致。</p></details><details><summary>输入数据多久更新一次?</summary><p>GDT 每月拍卖两次,期货每个交易日都有成交。平台的价格数据每周更新一次。</p></details><details><summary>这是官方预测吗?</summary><p>不是。这是公开透明的模型估算,供计划参考,与官方和银行的预测并列展示。</p></details></section>
+<p class="more"><a class="cta" href="/zh/#fgmp">打开奶价预测</a></p>
+</article>
+</main>
+<footer><nav><a href="/zh/product-mix-optimisation/">产品组合优化</a><a href="/zh/dairy-plant-digital-twin/">数位工厂</a><a href="/zh/dairy-commodity-prices/">乳品行情与中国进口成本</a><a href="/zh/">平台首页</a></nav><p>© 2026 aidairy.co.nz · 版权所有,保留所有权利</p></footer>
+</body>
+</html>

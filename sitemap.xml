@@ -1,7 +1,73 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://aidairy.co.nz/</loc>
     <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aidairy.co.nz/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aidairy.co.nz/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aidairy.co.nz/"/>
+  </url>
+  <url>
+    <loc>https://aidairy.co.nz/zh/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aidairy.co.nz/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aidairy.co.nz/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aidairy.co.nz/"/>
+  </url>
+  <url>
+    <loc>https://aidairy.co.nz/milk-price-forecast/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aidairy.co.nz/milk-price-forecast/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aidairy.co.nz/zh/milk-price-forecast/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aidairy.co.nz/milk-price-forecast/"/>
+  </url>
+  <url>
+    <loc>https://aidairy.co.nz/zh/milk-price-forecast/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aidairy.co.nz/milk-price-forecast/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aidairy.co.nz/zh/milk-price-forecast/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aidairy.co.nz/milk-price-forecast/"/>
+  </url>
+  <url>
+    <loc>https://aidairy.co.nz/product-mix-optimisation/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aidairy.co.nz/product-mix-optimisation/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aidairy.co.nz/zh/product-mix-optimisation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aidairy.co.nz/product-mix-optimisation/"/>
+  </url>
+  <url>
+    <loc>https://aidairy.co.nz/zh/product-mix-optimisation/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aidairy.co.nz/product-mix-optimisation/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aidairy.co.nz/zh/product-mix-optimisation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aidairy.co.nz/product-mix-optimisation/"/>
+  </url>
+  <url>
+    <loc>https://aidairy.co.nz/dairy-plant-digital-twin/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aidairy.co.nz/dairy-plant-digital-twin/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aidairy.co.nz/zh/dairy-plant-digital-twin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aidairy.co.nz/dairy-plant-digital-twin/"/>
+  </url>
+  <url>
+    <loc>https://aidairy.co.nz/zh/dairy-plant-digital-twin/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aidairy.co.nz/dairy-plant-digital-twin/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aidairy.co.nz/zh/dairy-plant-digital-twin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aidairy.co.nz/dairy-plant-digital-twin/"/>
+  </url>
+  <url>
+    <loc>https://aidairy.co.nz/dairy-commodity-prices/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aidairy.co.nz/dairy-commodity-prices/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aidairy.co.nz/zh/dairy-commodity-prices/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aidairy.co.nz/dairy-commodity-prices/"/>
+  </url>
+  <url>
+    <loc>https://aidairy.co.nz/zh/dairy-commodity-prices/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aidairy.co.nz/dairy-commodity-prices/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aidairy.co.nz/zh/dairy-commodity-prices/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aidairy.co.nz/dairy-commodity-prices/"/>
   </url>
 </urlset>
