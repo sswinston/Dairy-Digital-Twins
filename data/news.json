@@ -1,24 +1,239 @@
 {
  "v": 1,
- "asof": "2026-12-04",
+ "asof": "2026-12-23",
  "digest": {
-  "date": "2026-12-04",
+  "date": "2026-12-23",
   "points": [
-   "GDT 12/1 场(第 417 场)指数 −3.6%,9 月以来首跌:全脂奶粉 3,855 美元/吨(−5.2%)、黄油 3,946(−6.1%)、无水奶油 4,741(−2.7%),脱脂奶粉 4,160(−0.8%)基本持平,酪乳粉 4,338(+3.1%)。",
-   "Fonterra 11/20 把 2026/27 预测奶价中值从 9.75 上调到 10.10 NZD/kgMS(区间 9.60–10.60);但 12/1 拍卖全脂奶粉意外下跌,NZX 称买家已锁定未来 2–3 个月货量。",
-   "SGX-NZX 期货(12/3–12/4):全脂奶粉 Jan-27 3,865、Jun-27 见顶 4,200 后回落到 3,700 以下;黄油 Jan-27 3,880,远月升到 2028 年 5,260;无水奶油 Jan-27 4,700。",
-   "中国:合同奶价从年内低点 3.01 升到 11 月上旬 3.11 元/公斤,散奶从 2.3 涨到 3.6 元/公斤,出现「散奶高于合同奶」倒挂;奶牛存栏 1,250 万头,较 2025 年初少 50 万头。",
-   "美国 USDA(11/27 周):WPC34 约 6,283 美元/吨(+1.8%),乳清粉 1,753、乳糖 1,631 持平小涨;CME 黄油 1.25 美元/磅、40 磅块奶酪 1.54 美元/磅,周均均下跌。"
+   "SGX-NZX 期货(12/23):全脂奶粉 Jan-27 成交 3,765 美元/吨(一周 −1.1%),脱脂奶粉 3,990(−0.5%),黄油前结算 3,825(−1.8%);全脂曲线 Jun-27 见顶 4,070 后回落到 Sep-27 3,570。",
+   "USDA 大洋洲(12/7–18):全脂奶粉中值 3,813(−3.5%)、脱脂奶粉 4,063(−3.3%)、黄油 4,000(−0.9%);一家新西兰奶价预测机构把 2026/27 预测降到 10.02 NZD/kgMS。",
+   "美国蛋白类走强:WPC34 约 6,449 美元/吨(+3.5%),酸酪蛋白约 11,023(+1.5%);CME 脱脂奶粉收 1.89 美元/磅。",
+   "Fonterra 12/17 法规口径预测:本季乳固体 15.73 亿公斤(9 月为 15.43 亿),奶价 10.09 NZD/kgMS;固定奶价计划已覆盖约 10% 收奶量。",
+   "中国:主产省生鲜乳 3.14 元/公斤持平、同比 +4.0%;10 月黄油进口同比 +47.8%;欧盟就中国乳品关税(7.4%–11.7%)诉诸 WTO。"
   ],
   "points_en": [
-   "GDT event 417 on 1 Dec: index −3.6%, the first fall since September. WMP US$3,855/t (−5.2%), butter 3,946 (−6.1%), AMF 4,741 (−2.7%); SMP 4,160 (−0.8%) roughly flat; BMP 4,338 (+3.1%).",
-   "On 20 Nov Fonterra lifted its 2026/27 forecast midpoint from 9.75 to NZ$10.10/kgMS (range 9.60–10.60), but WMP fell unexpectedly at the 1 Dec auction; NZX says buyers have already secured volumes for the next two to three months.",
-   "SGX-NZX futures (3–4 Dec): WMP Jan-27 3,865, peaking at 4,200 in Jun-27 before easing below 3,700; butter Jan-27 3,880, rising to 5,260 in 2028; AMF Jan-27 4,700.",
-   "China: contract raw milk rose from a low of CNY 3.01 to 3.11/kg in early November, while spot milk jumped from 2.3 to 3.6/kg, now above contract prices; the dairy herd is 12.5 million, 0.5 million fewer than at the start of 2025.",
-   "USDA (week of 27 Nov): WPC34 about US$6,283/t (+1.8%), whey 1,753 and lactose 1,631 flat to slightly higher; CME butter US$1.25/lb and 40-lb block cheese US$1.54/lb, both lower on the week."
+   "SGX-NZX futures (23 Dec): WMP Jan-27 traded at US$3,765/t (−1.1% on the week), SMP 3,990 (−0.5%), butter prior settle 3,825 (−1.8%); the WMP curve peaks at 4,070 in Jun-27 and eases to 3,570 by Sep-27.",
+   "USDA Oceania (7–18 Dec): WMP midpoint 3,813 (−3.5%), SMP 4,063 (−3.3%), butter 4,000 (−0.9%); a NZ milk-price forecaster cut its 2026/27 forecast to NZ$10.02/kgMS.",
+   "US proteins firmer: WPC34 about US$6,449/t (+3.5%), acid casein about 11,023 (+1.5%); CME NDM closed at US$1.89/lb.",
+   "Fonterra's 17 Dec regulatory forecast: 1,573m kgMS this season (1,543m in September), milk price NZ$10.09/kgMS; its Fixed Milk Price scheme now covers about 10% of collections.",
+   "China: raw milk CNY 3.14/kg in main provinces, flat on the week and +4.0% year on year; October butter imports +47.8%; the EU has taken China's 7.4%–11.7% dairy tariffs to the WTO."
   ]
  },
  "items": [
+  {
+   "id": "dairynews-20261223-1",
+   "date": "2026-12-23",
+   "src": "DairyNews.today",
+   "src_en": "DairyNews.today",
+   "cat": "cn",
+   "title": "中国 10 月黄油进口同比增 47.8%,无水奶油增 87.4%;1–10 月脱脂奶粉进口降 20.8%",
+   "title_en": "China's October butter imports up 47.8% and AMF up 87.4%; Jan–Oct SMP imports down 20.8%",
+   "url": "https://dairynews.today/news/china_importa_47_8_m_s_mantequilla_y_26_8_menos_leche_desnatada_en_polvo_3497108.html",
+   "sum": "中国 10 月进口黄油 8,373 吨、无水奶油 1,814 吨(+87.4%),脱脂奶粉 6,914 吨;1–10 月脱脂奶粉进口 143,844 吨,同比 −20.8%。报道称乳清粉、乳糖进口下降,奶酪、稀奶油进口增长。",
+   "sum_en": "China imported 8,373 t of butter and 1,814 t of AMF (+87.4%) in October, plus 6,914 t of SMP; Jan–Oct SMP imports were 143,844 t, down 20.8%. The report says whey powder and lactose imports fell while cheese and cream imports rose.",
+   "tags": [
+    "Butter",
+    "AMF",
+    "SMP",
+    "进口"
+   ],
+   "impact": "乳脂 ↑ 奶粉 ↓",
+   "impact_en": "Fats ↑ Powders ↓"
+  },
+  {
+   "id": "nzx-20261223-1",
+   "date": "2026-12-23",
+   "src": "SGX-NZX",
+   "src_en": "SGX-NZX",
+   "cat": "price",
+   "title": "乳品期货:全脂奶粉 Jan-27 成交 3,765 美元/吨,一周跌 1.1%;黄油近月 3,825",
+   "title_en": "Dairy futures: WMP Jan-27 trades at US$3,765/t, down 1.1% on the week; butter front month 3,825",
+   "url": "https://www.nzx.com/markets/nzx-dairy-derivatives/quotes/futures/WMP",
+   "sum": "12/23 行情:全脂奶粉 Jan-27 成交 3,765(12/16 为 3,805),曲线 Jun-27 见顶 4,070 后回落到 Sep-27 3,570。脱脂奶粉 Jan-27 成交 3,990(12/16 为 4,010),May-27 4,055。黄油 Jan-27 前结算 3,825(12/16 为 3,895),Oct-27 起 4,700;无水奶油 Jan-27 4,690,Oct-27 成交 5,595。",
+   "sum_en": "23 Dec quotes: WMP Jan-27 traded at 3,765 (3,805 on 16 Dec); the curve peaks at 4,070 in Jun-27 and eases to 3,570 by Sep-27. SMP Jan-27 traded at 3,990 (4,010 on 16 Dec), May-27 4,055. Butter Jan-27 prior settle 3,825 (3,895 on 16 Dec), 4,700 from Oct-27; AMF Jan-27 4,690, Oct-27 traded at 5,595.",
+   "tags": [
+    "WMP",
+    "SMP",
+    "Butter",
+    "AMF",
+    "期货"
+   ],
+   "impact": "奶粉 ↓ 乳脂 ↓",
+   "impact_en": "Powders ↓ Fats ↓"
+  },
+  {
+   "id": "dairynews-20261222-3",
+   "date": "2026-12-22",
+   "src": "DairyNews.today",
+   "src_en": "DairyNews.today",
+   "cat": "global",
+   "title": "欧盟 10 月收奶量同比降 1.1%,德国仍增长",
+   "title_en": "EU milk deliveries fall 1.1% in October while Germany still grows",
+   "url": "https://dairynews.today/news/eu_milk_deliveries_fall_1_1_in_october_as_germany_records_growth_2214500.html",
+   "sum": "欧盟 10 月收奶量同比 −1.1%,法国降幅贡献最大;爱尔兰 4 月起先放缓,荷兰、波兰随后下降,德国 10 月仍同比增长,11 月周度数据显示放缓。报道称供奶减少与蛋白类乳品报价走强同时出现。",
+   "sum_en": "EU milk deliveries fell 1.1% year on year in October, with France the biggest contributor; Ireland slowed from April, followed by the Netherlands and Poland, while Germany still grew in October before weekly data showed a slowdown in November. The decline coincided with firmer quotes for protein-based dairy products.",
+   "tags": [
+    "奶源",
+    "欧盟"
+   ],
+   "impact": "蛋白 ↑",
+   "impact_en": "Proteins ↑"
+  },
+  {
+   "id": "dairynews-20261222-2",
+   "date": "2026-12-22",
+   "src": "DairyNews.today",
+   "src_en": "DairyNews.today",
+   "cat": "cn",
+   "title": "欧盟就中国乳品关税(7.4%–11.7%)诉诸 WTO,商务部称将依规维护权益",
+   "title_en": "EU takes China's 7.4%–11.7% dairy tariffs to the WTO; China says it will defend its rights",
+   "url": "https://dairynews.today/news/china_pledges_to_defend_its_rights_after_eu_challenges_dairy_tariffs_at_wto_7893325.html",
+   "sum": "中国此前对欧盟乳品加征关税,2 月降到 7.4%–11.7%。欧盟农业委员 Hansen 12 月 21 日称关税缺乏依据、违反 WTO 规则;中国商务部次日回应称将按 WTO 争端解决程序采取下一步行动。",
+   "sum_en": "China had imposed duties on EU dairy before cutting them in February to 7.4%–11.7%. EU agriculture commissioner Hansen said on 21 Dec the tariffs were unjustified and breached WTO rules; China's commerce ministry replied the next day that it would take next steps under WTO dispute settlement.",
+   "tags": [
+    "关税",
+    "进口",
+    "欧盟"
+   ],
+   "impact": "",
+   "impact_en": ""
+  },
+  {
+   "id": "dairynews-20261222-1",
+   "date": "2026-12-22",
+   "src": "DairyNews.today",
+   "src_en": "DairyNews.today",
+   "cat": "price",
+   "title": "GDT Pulse 第 124 场(12/22):无水奶油均价 4,665 美元/吨居首",
+   "title_en": "GDT Pulse auction 124 (22 Dec): AMF leads at US$4,665/t",
+   "url": "https://dairynews.today/news/anhydrous_milk_fat_leads_gdt_pulse_auction_124_at_4_665_a_tonne_8381403.html",
+   "sum": "12 月 22 日 GDT Pulse 第 124 场均价:无水奶油 4,665 美元/吨,脱脂奶粉 3,902,黄油 3,775,全脂奶粉 3,743。下一场 GDT 主拍卖在 2027 年 1 月 5 日。",
+   "sum_en": "Average prices at GDT Pulse auction 124 on 22 Dec: AMF US$4,665/t, SMP 3,902, butter 3,775, WMP 3,743. The next main GDT event is on 5 January 2027.",
+   "tags": [
+    "AMF",
+    "SMP",
+    "Butter",
+    "WMP",
+    "GDT"
+   ],
+   "impact": "",
+   "impact_en": ""
+  },
+  {
+   "id": "usda-20261218-2",
+   "date": "2026-12-18",
+   "src": "USDA Dairy Market News",
+   "src_en": "USDA Dairy Market News",
+   "cat": "global",
+   "title": "USDA 周报:WPC34 中值升到约 6,449 美元/吨,酸酪蛋白约 11,023;CME 脱脂奶粉收 1.89 美元/磅",
+   "title_en": "USDA weekly: WPC34 midpoint up to about US$6,449/t, acid casein about 11,023; CME NDM closes at US$1.89/lb",
+   "url": "https://www.ams.usda.gov/mnreports/dywweeklyreport.pdf",
+   "sum": "12/14–18 周:WPC34 mostly 2.75–3.10 美元/磅(约 6,449 美元/吨,前周 6,228),酸酪蛋白 4.60–5.40(约 11,023,前周 10,858),中部干乳清 mostly 0.76–0.84(约 1,764),乳糖 mostly 0.70–0.78(约 1,631)。CME 黄油收 1.2350、脱脂奶粉 1.8900、干乳清 0.9300 美元/磅。西部部分大厂计划 Q1 从 WPC80 转回生产干乳清。",
+   "sum_en": "Week of 14–18 Dec: WPC34 mostly US$2.75–3.10/lb (about US$6,449/t vs 6,228), acid casein 4.60–5.40 (about 11,023 vs 10,858), Central dry whey mostly 0.76–0.84 (about 1,764), lactose mostly 0.70–0.78 (about 1,631). CME butter closed at 1.2350, NDM 1.8900, dry whey 0.9300 US$/lb. Some large Western plants plan to switch from WPC80 back to dry whey in Q1.",
+   "tags": [
+    "WPC",
+    "Casein",
+    "Whey",
+    "Lactose",
+    "SMP"
+   ],
+   "impact": "蛋白 ↑",
+   "impact_en": "Proteins ↑"
+  },
+  {
+   "id": "usda-20261218-1",
+   "date": "2026-12-18",
+   "src": "USDA Dairy Market News",
+   "src_en": "USDA Dairy Market News",
+   "cat": "price",
+   "title": "USDA 大洋洲报价:全脂奶粉中值降到 3,813 美元/吨,脱脂奶粉 4,063,黄油 4,000",
+   "title_en": "USDA Oceania prices: WMP midpoint falls to US$3,813/t, SMP 4,063, butter 4,000",
+   "url": "https://www.ams.usda.gov/mnreports/dybdairyinternational.pdf",
+   "sum": "12/7–18 大洋洲 FOB:全脂奶粉 3,675–3,950(中值较 12/4 −3.5%),脱脂奶粉 3,925–4,200(−3.3%),黄油 3,800–4,200(−0.9%),切达 3,825–4,400。报告称新西兰一家奶价预测机构在 GDT 418 场后把 2026/27 预测降到 10.02 NZD/kgMS(区间 9.91–10.29),Sep-27 奶价期货结算 10.09。",
+   "sum_en": "Oceania FOB, 7–18 Dec: WMP 3,675–3,950 (midpoint −3.5% vs 4 Dec), SMP 3,925–4,200 (−3.3%), butter 3,800–4,200 (−0.9%), cheddar 3,825–4,400. The report says a NZ milk-price forecaster cut its 2026/27 forecast to NZ$10.02/kgMS (range 9.91–10.29) after GDT event 418; Sep-27 milk price futures settled at 10.09.",
+   "tags": [
+    "WMP",
+    "SMP",
+    "Butter",
+    "Cheddar",
+    "奶价"
+   ],
+   "impact": "奶粉 ↓ 乳脂 ↓",
+   "impact_en": "Powders ↓ Fats ↓"
+  },
+  {
+   "id": "fonterra-20261217-1",
+   "date": "2026-12-17",
+   "src": "Fonterra(DIRA 公告)",
+   "src_en": "Fonterra (DIRA notice)",
+   "cat": "nz",
+   "title": "Fonterra 法规口径预测:2026/27 季乳固体 15.73 亿公斤,奶价 10.09 NZD/kgMS",
+   "title_en": "Fonterra regulatory forecast: 2026/27 milksolids 1,573m kg, milk price NZ$10.09/kgMS",
+   "url": "https://www.fonterra.com/content/dam/fonterra-public-website/fonterra-new-zealand/documents/pdf/dira/public-notice-20261217.pdf",
+   "sum": "截至 12 月 17 日的 DIRA 法规口径预测:股东原奶 167 亿升,乳固体 15.73 亿公斤(9 月 1 日公告为 15.43 亿),奶总成本 158.75 亿新西兰元,奶价 10.09 NZD/kgMS;冬季奶附加成本北岛 1.45、南岛 1.86 NZD/kgMS。",
+   "sum_en": "DIRA forecast as at 17 Dec: shareholder raw milk 16.7 billion litres, milksolids 1,573m kg (1,543m in the 1 September notice), total cost of milk NZ$15,875m, milk price NZ$10.09/kgMS; winter milk premium NZ$1.45/kgMS North Island, 1.86 South Island.",
+   "tags": [
+    "奶价",
+    "奶源",
+    "Fonterra"
+   ],
+   "impact": "",
+   "impact_en": ""
+  },
+  {
+   "id": "moa-20261216-1",
+   "date": "2026-12-16",
+   "src": "农业农村部畜牧兽医局",
+   "src_en": "China MARA Animal Husbandry Bureau",
+   "cat": "cn",
+   "title": "12 月第 2 周:主产省生鲜乳均价 3.14 元/公斤,与前一周持平,同比 +4.0%",
+   "title_en": "Week 2 of December: raw milk in main producing provinces CNY 3.14/kg, flat on the week, +4.0% year on year",
+   "url": "https://xmsyj.moa.gov.cn/jcyj/202612/t20261216_6490325.htm",
+   "sum": "内蒙古、河北等 10 个主产省份生鲜乳平均价格 3.14 元/公斤,与前一周持平,同比上涨 4.0%(采集日 12 月 10 日)。同期豆粕价格环比下跌,玉米持平。",
+   "sum_en": "Average raw milk price in 10 main producing provinces including Inner Mongolia and Hebei was CNY 3.14/kg, unchanged on the week and up 4.0% year on year (collected 10 Dec). Soybean meal fell on the week; corn was flat.",
+   "tags": [
+    "生鲜乳",
+    "奶价"
+   ],
+   "impact": "",
+   "impact_en": ""
+  },
+  {
+   "id": "farmersweekly-20261215-1",
+   "date": "2026-12-15",
+   "src": "Farmers Weekly NZ",
+   "src_en": "Farmers Weekly NZ",
+   "cat": "co",
+   "title": "Fonterra 固定奶价计划 2026 年分配 1.6 亿公斤乳固体,约占收奶量 10%",
+   "title_en": "Fonterra Fixed Milk Price scheme allocates 160m kgMS in 2026, about 10% of collections",
+   "url": "https://www.farmersweekly.co.nz/markets/dairy-markets/fonterra-sees-growing-demand-for-fixed-milk-price-scheme/",
+   "sum": "3–12 月共分配 1.6 亿公斤乳固体(本季 1.43 亿、下季 0.17 亿),2025 年为 1.14 亿。6–11 月申请 2,672 份,上年同期 1,390 份;11 月最忙,846 份申请、分配近 3,200 万公斤,固定价报价扣费后为 10.42 NZD/kgMS。",
+   "sum_en": "From March to December, 160m kgMS was allocated (143m for this season, 17m for next), up from 114m in 2025. Applications from June to November totalled 2,672 versus 1,390 a year earlier; November was busiest with 846 applications and nearly 32m kg allocated, at an offer price of NZ$10.42/kgMS net of fees.",
+   "tags": [
+    "奶价",
+    "Fonterra"
+   ],
+   "impact": "",
+   "impact_en": ""
+  },
+  {
+   "id": "rnz-20261215-1",
+   "date": "2026-12-15",
+   "src": "RNZ",
+   "src_en": "RNZ",
+   "cat": "nz",
+   "title": "Fonterra 申请在坎特伯雷最多倾倒 2,200 万升原奶到土地,称是最后手段",
+   "title_en": "Fonterra seeks consent to discharge up to 22 million litres of raw milk to land in Canterbury, calls it a last resort",
+   "url": "https://www.rnz.co.nz/news/country/3223551/fonterra-says-raw-milk-dumping-direct-to-land-in-canterbury-a-last-resort",
+   "sum": "Fonterra 向坎特伯雷地区议会申请变更 7 项许可条件,在自然灾害、停电或网络攻击等加工受限时可能倾倒最多 2,200 万升原奶。公司称首选把原奶混入现有废水经灌溉系统排放,直接排到土地是最后手段;不打算增加监测,Clandeboye 和 Darfield 已有地下水监测要求。",
+   "sum_en": "Fonterra has applied to Environment Canterbury to vary seven consents so it could discharge up to 22 million litres of raw milk when processing is constrained, such as by natural disasters, power outages or cyber attacks. It prefers mixing milk into existing wastewater for irrigation; direct discharge to land would be a last resort. It proposes no extra monitoring, noting groundwater monitoring is already required at Clandeboye and Darfield.",
+   "tags": [
+    "生鲜乳",
+    "坎特伯雷",
+    "Fonterra"
+   ],
+   "impact": "",
+   "impact_en": ""
+  },
   {
    "id": "nzx-20261204-1",
    "date": "2026-12-04",
@@ -60,6 +275,22 @@
    "impact_en": "Powders ↓ Fats ↓"
   },
   {
+   "id": "commodityboard-20261201-1",
+   "date": "2026-12-01",
+   "src": "commodity-board.com",
+   "cat": "global",
+   "title": "EEX 黄油期货曲线平稳,波兰现货黄油回升到 3.96 欧元/公斤",
+   "url": "https://commodity-board.com/butter-futures-flatten-while-spot-eu-prices-edge-higher-2",
+   "sum": "11/30 EEX 黄油 Dec-26 结算 3,784 欧元/吨(约 4,122 美元/吨),Dec-27 4,625 欧元/吨,曲线小幅升水、当日无变化。波兰 82% 鲜黄油 3.96 欧元/公斤,周环比持平,11 月早些时候曾低至 3.64。",
+   "tags": [
+    "Butter"
+   ],
+   "impact": "",
+   "src_en": "commodity-board.com",
+   "title_en": "EEX butter curve steady; Polish spot butter back up to €3.96/kg",
+   "sum_en": "On 30 Nov EEX butter Dec-26 settled at €3,784/t (about US$4,122/t), Dec-27 €4,625/t, a small contango, unchanged on the day. Polish 82% fresh butter €3.96/kg, flat week on week, after a low of 3.64 earlier in November."
+  },
+  {
    "id": "eastmoney-20261201-1",
    "date": "2026-12-01",
    "src": "东方财富(引第一财经、农业农村部数据)",
@@ -75,22 +306,6 @@
    "title_en": "China spot milk rises to CNY 3.6/kg, above contract milk",
    "sum_en": "Contract milk rose from a low of CNY 3.01/kg to 3.11/kg in early November; spot milk rose from 2.3 to 3.6/kg. The dairy herd was 12.5 million at the start of 2026, 0.5 million fewer than a year earlier; CITIC Securities estimates spot milk up over 30% y/y and raw milk shortfalls of 1%, 4% and 1% in 2027–2029.",
    "impact_en": "China raw milk ↑"
-  },
-  {
-   "id": "commodityboard-20261201-1",
-   "date": "2026-12-01",
-   "src": "commodity-board.com",
-   "cat": "global",
-   "title": "EEX 黄油期货曲线平稳,波兰现货黄油回升到 3.96 欧元/公斤",
-   "url": "https://commodity-board.com/butter-futures-flatten-while-spot-eu-prices-edge-higher-2",
-   "sum": "11/30 EEX 黄油 Dec-26 结算 3,784 欧元/吨(约 4,122 美元/吨),Dec-27 4,625 欧元/吨,曲线小幅升水、当日无变化。波兰 82% 鲜黄油 3.96 欧元/公斤,周环比持平,11 月早些时候曾低至 3.64。",
-   "tags": [
-    "Butter"
-   ],
-   "impact": "",
-   "src_en": "commodity-board.com",
-   "title_en": "EEX butter curve steady; Polish spot butter back up to €3.96/kg",
-   "sum_en": "On 30 Nov EEX butter Dec-26 settled at €3,784/t (about US$4,122/t), Dec-27 €4,625/t, a small contango, unchanged on the day. Polish 82% fresh butter €3.96/kg, flat week on week, after a low of 3.64 earlier in November."
   },
   {
    "id": "dairynews-20261130-1",
@@ -164,6 +379,24 @@
    "impact_en": "Powders ↑ Fats ↓"
   },
   {
+   "id": "ukragro-20261116-1",
+   "date": "2026-11-16",
+   "src": "UkrAgroConsult(引 Rabobank)",
+   "cat": "global",
+   "title": "Rabobank Q4:主要出口地区奶产量转降,预计 2027 上半年奶粉涨、黄油承压",
+   "url": "https://ukragroconsult.com/en/news/rabobank-expects-milk-powder-prices-to-rise-and-butter-prices-to-fall-in-2027/",
+   "sum": "七大出口地区 2026 年 Q4 奶产量预计同比 −0.2%,2027 上半年持平;欧盟 10 月牧场奶价 45.12 欧元/100kg,同比 −13.9%;新西兰乳固体到 2027 年年中可能创近 20 亿公斤新高。大洋洲全脂奶粉 2027 上半年看涨,黄油因乳脂充裕继续承压。",
+   "tags": [
+    "WMP",
+    "Butter"
+   ],
+   "impact": "奶粉 ↑ 乳脂 ↓",
+   "src_en": "UkrAgroConsult (citing Rabobank)",
+   "title_en": "Rabobank Q4: Big 7 milk output turns lower; powders seen up, butter under pressure in H1 2027",
+   "sum_en": "Big 7 milk output forecast −0.2% y/y in Q4 2026 and flat in H1 2027; EU farmgate milk €45.12/100kg in October, −13.9% y/y; NZ milk solids could reach a near-record 2 billion kg by mid-2027. Oceania WMP expected higher in H1 2027, butter weighed down by ample milkfat.",
+   "impact_en": "Powders ↑ Fats ↓"
+  },
+  {
    "id": "nzx-curve-20261116",
    "date": "2026-11-16",
    "src": "SGX-NZX",
@@ -181,24 +414,6 @@
    "src_en": "SGX-NZX",
    "title_en": "Futures curve: WMP high near, low far; butter higher in deferred months",
    "sum_en": "WMP Dec-26 4,190 → May-27 4,505 → Nov-27 3,740; SMP peaks at 4,275 in May-27 then eases; butter Jan-27 3,990 → Nov-27 4,905; AMF deferred 5,850."
-  },
-  {
-   "id": "ukragro-20261116-1",
-   "date": "2026-11-16",
-   "src": "UkrAgroConsult(引 Rabobank)",
-   "cat": "global",
-   "title": "Rabobank Q4:主要出口地区奶产量转降,预计 2027 上半年奶粉涨、黄油承压",
-   "url": "https://ukragroconsult.com/en/news/rabobank-expects-milk-powder-prices-to-rise-and-butter-prices-to-fall-in-2027/",
-   "sum": "七大出口地区 2026 年 Q4 奶产量预计同比 −0.2%,2027 上半年持平;欧盟 10 月牧场奶价 45.12 欧元/100kg,同比 −13.9%;新西兰乳固体到 2027 年年中可能创近 20 亿公斤新高。大洋洲全脂奶粉 2027 上半年看涨,黄油因乳脂充裕继续承压。",
-   "tags": [
-    "WMP",
-    "Butter"
-   ],
-   "impact": "奶粉 ↑ 乳脂 ↓",
-   "src_en": "UkrAgroConsult (citing Rabobank)",
-   "title_en": "Rabobank Q4: Big 7 milk output turns lower; powders seen up, butter under pressure in H1 2027",
-   "sum_en": "Big 7 milk output forecast −0.2% y/y in Q4 2026 and flat in H1 2027; EU farmgate milk €45.12/100kg in October, −13.9% y/y; NZ milk solids could reach a near-record 2 billion kg by mid-2027. Oceania WMP expected higher in H1 2027, butter weighed down by ample milkfat.",
-   "impact_en": "Powders ↑ Fats ↓"
   },
   {
    "id": "usda-20261113",
