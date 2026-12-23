@@ -9,6 +9,8 @@ a{color:var(--ac)}a:focus-visible{outline:2px solid var(--ac);outline-offset:3px
 .top nav a:hover,.top nav a[aria-current]{color:#fff}.top nav a[aria-current]{box-shadow:0 2px 0 var(--ac)}
 .lang{font-size:14px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 12px}
 main{max-width:760px;margin:0 auto;padding:56px 24px 40px}
+.watch{margin:0 0 26px}.watch video{display:block;width:100%;height:auto;max-height:min(80vh,1000px);aspect-ratio:16/9;background:#000;border-radius:16px;border:1px solid var(--line)}
+main:has(.watch){max-width:1000px}main:has(.watch) .lead,main:has(.watch) section{max-width:760px}
 h1{font:600 clamp(32px,5vw,48px)/1.12 var(--display);letter-spacing:-.02em;margin:0 0 18px;color:#fff}
 .lead{font-size:19px;color:#c9d6d3;margin:0 0 26px}
 .cta{display:inline-block;background:var(--ac);color:#06231d;font-weight:600;text-decoration:none;padding:11px 20px;border-radius:999px}

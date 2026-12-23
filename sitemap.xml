@@ -1,73 +1,103 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://aidairy.co.nz/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aidairy.co.nz/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aidairy.co.nz/zh/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aidairy.co.nz/"/>
   </url>
   <url>
     <loc>https://aidairy.co.nz/zh/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aidairy.co.nz/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aidairy.co.nz/zh/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aidairy.co.nz/"/>
   </url>
   <url>
     <loc>https://aidairy.co.nz/milk-price-forecast/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aidairy.co.nz/milk-price-forecast/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aidairy.co.nz/zh/milk-price-forecast/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aidairy.co.nz/milk-price-forecast/"/>
   </url>
   <url>
     <loc>https://aidairy.co.nz/zh/milk-price-forecast/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aidairy.co.nz/milk-price-forecast/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aidairy.co.nz/zh/milk-price-forecast/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aidairy.co.nz/milk-price-forecast/"/>
   </url>
   <url>
     <loc>https://aidairy.co.nz/product-mix-optimisation/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aidairy.co.nz/product-mix-optimisation/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aidairy.co.nz/zh/product-mix-optimisation/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aidairy.co.nz/product-mix-optimisation/"/>
   </url>
   <url>
     <loc>https://aidairy.co.nz/zh/product-mix-optimisation/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aidairy.co.nz/product-mix-optimisation/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aidairy.co.nz/zh/product-mix-optimisation/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aidairy.co.nz/product-mix-optimisation/"/>
   </url>
   <url>
     <loc>https://aidairy.co.nz/dairy-plant-digital-twin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aidairy.co.nz/dairy-plant-digital-twin/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aidairy.co.nz/zh/dairy-plant-digital-twin/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aidairy.co.nz/dairy-plant-digital-twin/"/>
   </url>
   <url>
     <loc>https://aidairy.co.nz/zh/dairy-plant-digital-twin/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aidairy.co.nz/dairy-plant-digital-twin/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aidairy.co.nz/zh/dairy-plant-digital-twin/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aidairy.co.nz/dairy-plant-digital-twin/"/>
   </url>
   <url>
     <loc>https://aidairy.co.nz/dairy-commodity-prices/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aidairy.co.nz/dairy-commodity-prices/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aidairy.co.nz/zh/dairy-commodity-prices/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aidairy.co.nz/dairy-commodity-prices/"/>
   </url>
   <url>
     <loc>https://aidairy.co.nz/zh/dairy-commodity-prices/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aidairy.co.nz/dairy-commodity-prices/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aidairy.co.nz/zh/dairy-commodity-prices/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aidairy.co.nz/dairy-commodity-prices/"/>
+  </url>
+  <url>
+    <loc>https://aidairy.co.nz/demo/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aidairy.co.nz/demo/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aidairy.co.nz/zh/demo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aidairy.co.nz/demo/"/>
+    <video:video>
+      <video:thumbnail_loc>https://aidairy.co.nz/media/demo-en-poster.jpg</video:thumbnail_loc>
+      <video:title>Dairy Digital Twin in 55 seconds</video:title>
+      <video:description>Watch a 55-second tour of Dairy Digital Twin: dairy market prices, the New Zealand milk-season curve, product mix, the NZ dairy overview and farm map, and the interactive digital plant.</video:description>
+      <video:content_loc>https://aidairy.co.nz/media/demo-en.mp4</video:content_loc>
+      <video:duration>55</video:duration>
+      <video:publication_date>2026-12-15T23:54:00+13:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://aidairy.co.nz/zh/demo/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aidairy.co.nz/demo/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aidairy.co.nz/zh/demo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aidairy.co.nz/demo/"/>
+    <video:video>
+      <video:thumbnail_loc>https://aidairy.co.nz/media/demo-zh-poster.jpg</video:thumbnail_loc>
+      <video:title>55 秒看懂乳品数字孪生</video:title>
+      <video:description>55 秒看完乳品数字孪生平台:乳品市场行情、新西兰奶季曲线、产品组合、新西兰乳业概览与牧场分布,以及交互式数位工厂。</video:description>
+      <video:content_loc>https://aidairy.co.nz/media/demo-zh.mp4</video:content_loc>
+      <video:duration>55</video:duration>
+      <video:publication_date>2026-12-15T23:54:00+13:00</video:publication_date>
+    </video:video>
   </url>
 </urlset>

@@ -10,6 +10,7 @@ The platform runs in the browser. Market data is public and updated weekly; ente
 - [Product-mix optimisation](https://aidairy.co.nz/product-mix-optimisation/): Optimise a dairy processor’s product mix with a linear-programming model of milk supply, plant capacity, recipes and prices. Month-by-month or season-linked with inventory, solved in seconds.
 - [Digital plant](https://aidairy.co.nz/dairy-plant-digital-twin/): An interactive digital twin of a dairy further-processing plant: dryers, MPC and casein plants, butter and lactoferrin plants and UF systems. Drag, duplicate or add units and the plan re-optimises instantly.
 - [Dairy prices & China import cost](https://aidairy.co.nz/dairy-commodity-prices/): Track whole milk powder, skim milk powder, butter, AMF, whey and other dairy commodity prices from GDT, SGX-NZX futures and USDA, and compare landed import cost into China with port spot prices.
+- [Demo video](https://aidairy.co.nz/demo/): Watch a 55-second tour of Dairy Digital Twin: dairy market prices, the New Zealand milk-season curve, product mix, the NZ dairy overview and farm map, and the interactive digital plant.
 
 ## 中文
 
@@ -17,6 +18,7 @@ The platform runs in the browser. Market data is public and updated weekly; ente
 - [产品组合优化](https://aidairy.co.nz/zh/product-mix-optimisation/): 用线性规划统筹奶源、工厂产能、配方与价格,为乳品加工企业找出最优产品组合。可逐月优化,也可全季联动带库存,秒级求解。
 - [数位工厂](https://aidairy.co.nz/zh/dairy-plant-digital-twin/): 乳品深加工工厂的交互式数字孪生:干燥塔、MPC 与 Casein 蛋白工厂、黄油工厂、乳铁蛋白工厂和超滤系统。拖动、并联或新增设备,生产计划立即重新优化。
 - [乳品行情与中国进口成本](https://aidairy.co.nz/zh/dairy-commodity-prices/): 跟踪 GDT、SGX-NZX 期货和 USDA 的全脂奶粉、脱脂奶粉、黄油、无水奶油、乳清等乳品价格,并把进口到中国的完税成本与国内港口现货价对照。
+- [演示视频](https://aidairy.co.nz/zh/demo/): 55 秒看完乳品数字孪生平台:乳品市场行情、新西兰奶季曲线、产品组合、新西兰乳业概览与牧场分布,以及交互式数位工厂。
 
 ## Data
 
