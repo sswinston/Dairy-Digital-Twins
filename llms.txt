@@ -4,6 +4,8 @@
 
 The platform runs in the browser. Market data is public and updated weekly; enterprise data in the demo is modelled.
 
+Usage: you may index these pages and quote them with attribution to aidairy.co.nz. Training or fine-tuning AI models on this content, and replicating the platform's code, models or configurations, are not permitted (see robots.txt and the Terms of Use on the site).
+
 ## Features
 
 - [Milk price forecast](https://aidairy.co.nz/milk-price-forecast/): Estimate the New Zealand farmgate milk price (NZD per kg milk solids) from GDT auction results, SGX-NZX futures and the exchange rate, and compare it with published forecasts.

@@ -1,4 +1,36 @@
+# aidairy.co.nz · Dairy Digital Twin · © All rights reserved.
+# Search engines and AI search may index this site and quote it with attribution.
+# Training or fine-tuning AI models on this content is not permitted. See the Terms of Use on the site.
+
+# search: building a search index and showing links and short excerpts.
+# ai-input: using content in real time to answer a question (retrieval, grounding), with attribution.
+# ai-train: training or fine-tuning AI models.
+
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
+
+# AI search and user-requested fetchers: allowed
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+# Model training crawlers: not allowed
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: meta-externalagent
+User-agent: cohere-training-data-crawler
+User-agent: Diffbot
+Disallow: /
 
 Sitemap: https://aidairy.co.nz/sitemap.xml
