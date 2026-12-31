@@ -22,4 +22,11 @@ Claude 的定时任务「乳品价格与资讯周更」每周三新西兰时间 
 
 ## 发布新版本网站
 
-用新的 `index.html` 整份替换并提交;`data/` 下的数据不受影响。
+用新的 `index.html`、`zh/index.html` 整份替换后,依次运行:
+
+```
+node tools/patch-ui.mjs     # 接回页面整洁层(ui-tidy.js / ui-tidy.css)、去掉首页演示视频卡片、手机缩放倍数
+node tools/build-guide.js   # 重新生成 Index 页 /guide/ 与 /zh/guide/(需要 playwright)
+```
+
+再提交。漏掉第一步,「?」说明、Index 入口和手机版数位工厂布局会消失。`data/` 下的数据不受影响。

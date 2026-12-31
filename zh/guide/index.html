@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Index · 算法与注释索引 | Dairy Digital Twin</title>
+<meta name="description" content="乳品数字孪生各页面「?」图标里的算法、假设与读图说明,按页面归类。">
+<link rel="canonical" href="https://aidairy.co.nz/zh/guide/">
+<link rel="alternate" hreflang="en" href="https://aidairy.co.nz/guide/"><link rel="alternate" hreflang="zh-CN" href="https://aidairy.co.nz/zh/guide/"><link rel="alternate" hreflang="x-default" href="https://aidairy.co.nz/guide/">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#0b1214">
+<link rel="stylesheet" href="/pages.css">
+<style>.toc{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 0}.toc a{font-size:14px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 13px}h2{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-top:52px;scroll-margin-top:16px}h2 a{font:400 14px var(--font);text-decoration:none;flex:none}details{border-top:1px solid var(--line);padding:11px 0}details:last-child{border-bottom:1px solid var(--line)}summary{cursor:pointer;color:#fff;font-weight:600;font-size:16px}details p,details ul{margin:10px 0 0;color:#c9d6d3;font-size:15.5px}.snap{font-size:14px;color:var(--mute)}</style>
+</head>
+<body>
+<header class="top"><a class="brand" href="/zh/">乳品数字孪生</a><a class="lang" href="/guide/" hreflang="en" lang="en">EN</a></header>
+<main>
+<h1>Index</h1>
+<p class="lead">各页面「?」图标里的全部说明,按页面归类。</p>
+<p class="snap">说明里的数字是 2026-12-31 演示企业的快照,最新数值以页面为准。</p>
+<nav class="toc" aria-label="目录"><a href="#home">首页</a><a href="#fgmp">奶价预测</a><a href="#px">产品价格</a><a href="#price">价格情景</a><a href="#nz">乳业总览</a><a href="#farms">牧场分布</a><a href="#config">数位工厂</a><a href="#path">收益排名</a><a href="#demand">S&amp;OP · 需求计划</a><a href="#prod">S&amp;OP · 生产计划</a><a href="#inv">S&amp;OP · 库存</a><a href="#mrp">S&amp;OP · 物料计划</a><a href="#arch">S&amp;OP · 程序架构</a><a href="#fin">财务</a><a href="#dash">报表</a><a href="#scen">方案对比</a></nav>
+<section><h2 id="home">首页<a href="/zh/#home">打开页面 →</a></h2>
+<details><summary>奶季曲线</summary><p>Fonterra 2025/26 实际收奶 1,571 百万 kgMS(FY26 年报),按 10.75 升/kgMS(全国 2025/26 平均,DairyNZ)折成 kL,按全国月度分布平滑成逐日、再合成 52 周。柱顶的起伏表示 95% 区间:按 DairyNZ 三个奶季各月单产的季节形状差异估算。</p></details>
+<details><summary>价格指数与进口成本对比</summary><p>国际拍卖与现货,折算到中国口岸的完税成本,再对照国内港口现货。</p></details>
+<details><summary>大宗乳品核心品类行情参考表</summary><p>理论完税到港成本 =(国际价 + 海运保费)× 汇率 7.15 ×(1 + 关税)×(1 + 增值税 13%);新西兰原产按零关税。不含港杂、清关和贸易商加价。走势按国际基准最近两期判断。</p></details>
+<details><summary>数位工厂</summary><p>典型深加工工厂:两座干燥塔、Casein 与 MPC 两座蛋白工厂、一座黄油工厂、一座乳铁蛋白工厂,以及配套的多套超滤。拖动设备、点开设备并联一台,或添加新组件,优化器会立即重排产品组合。</p></details></section>
+<section><h2 id="fgmp">奶价预测<a href="/zh/#fgmp">打开页面 →</a></h2>
+<details><summary>Farmgate 奶价预测</summary><p>过去十季的开季预测与最终奶价、本季 Fonterra 每次修订,以及各机构和公式对后市的判断。单位:NZD/kgMS。</p><p>过去 10 季里,7 季奶价明显高于牧场盈亏平衡价(每 kgMS 多 0.5 元以上),最好的是 2024/25(+1.87);2018/19、2022/23、2023/24 只多出 0.49、0.37、0.08,处在亏损边缘。成本一路抬升:盈亏平衡价从 5.28 涨到 2026/27 预测的 8.79。NZX 本季期货 12-01 收在 10.33,比 Fonterra 当前中值 10.10 高 0.23,市场押注下一次还会上调。</p><p>盈亏平衡奶价 = 牧场经营支出 + 折旧 + 利息与地租 + 税 + 家庭生活支出 − 出售牲畜等其他收入,按全国自营牧场平均(DairyNZ Econ Tracker / Economic Survey)。2023/24 起为 DairyNZ 公布值(2026/27 为 6 月预测);2016/17–2022/23 DairyNZ 没有逐季公开,用同口径每 kgMS 经营成本按 2023/24 比例折算,虚线表示估算。 SGX-NZX 奶价期货(MKP,每张 1,000 kgMS,按 Fonterra 最终奶价现金结算;MKPU27 = 2026/27 季,2027 年 9 月到期)。NZX 网站不提供可下载的逐日历史,这里是 NZX 当日结算价与公开报道里的收盘价节点,之后由每周任务追加。</p></details>
+<details><summary>合作社平均奶价(2005/06 – 2025/26)</summary><p>2025/26 全国合作社加权平均 <b>10.44</b> 元/kgMS(含分红),比近 5 季名义均值 9.67 高 0.77;扣除通胀后只比 5 季均值 10.39 高 0.05。按今天的钱算,最高是 2007/08(12.04),最低是 2015/16(5.95)。</p></details>
+<details><summary>预测机构准确率</summary><p>按预测发出的时点分三段,各取每季该段最后一次预测,与最终奶价比平均绝对误差(元/kgMS)。综合 = 三段误差的平均,越小越准;方向命中 = 每次调整的方向是否朝着最终奶价。开季 = 季前至 8 月底;季中 = 9 月至次年 1 月;季末 = 2 月至 6 月。每段取该机构最后一次预测。interest.co.nz 记录值时点不明,按季末计。</p><p>综合最准的是 <b>Westpac</b>(0.44),其次 BNZ(0.49)。开季预测误差普遍在 0.8–1.3 元之间,Rabobank 开季最准(0.77),Fonterra 自己的开季预测误差 1.23;到季末各家都收敛到 0.2 以内。季中是拉开差距的阶段,也是市场急涨急跌时最考验判断的时候。样本仍然少(每家 2–5 季、每段 1–5 个数),排名差距在几分到一两毛之间时不必太当真。</p></details>
+<details><summary>市场剧烈波动时,谁先调、调得对不对</summary><p>绿色 = 这次调整让预测更接近最终奶价。</p></details>
+<details><summary>奶价是怎么算出来的</summary><p>依据 Fonterra《Farmgate Milk Price Manual》(2025-08-01 生效,FY26 版)。奶价不是 Fonterra 自己的利润分成,而是假设一家只做大宗奶粉的「参考加工商」能付给牧场的最高价。</p></details>
+<details><summary>产品收入</summary><p>全部收奶做成 WMP 或 SMP,多余乳脂做黄油或 AMF,加 BMP;按基准售价(GDT 成交 + 提前 1–5 个月签的合同)、新西兰码头离岸,按生产月到销售月的节奏卖出;美元收入按 Fonterra 当月外汇对冲均价换成新西兰元</p></details>
+<details><summary>− 现金成本</summary><p>标准工厂的变动制造成本(包装、能源、水、化学品)、固定制造成本(人工)、维修、收奶运输、到码头的供应链、乳糖补足、GDT 或代理销售费、管理费、化验、研发、税</p></details>
+<details><summary>− 资本成本</summary><p>固定资产基础和营运资本按 WACC 计回报,加折旧</p></details>
+<details><summary>± 调整</summary><p>冬季奶溢价、合同奶折扣、罚扣与其他调整</p></details>
+<details><summary>÷ 收奶 kgMS</summary><p>得到每 kgMS 奶价;由独立的奶价小组计算,奶价委员会监督,商务委员会按乳业法 5A 部分审查</p></details>
+<details><summary>对预测意味着什么</summary><ul class=""><li>只有 <b>WMP、SMP、黄油、AMF、BMP</b> 进篮子;奶酪、酪蛋白、WPC 不影响奶价。全脂粉量最大,所以 GDT 全脂粉价格最关键。</li><li>售价含提前 1–5 个月签的合同,GDT 的变动要隔一两个月才完全反映。</li><li>汇率用对冲后的均价,短期汇率波动影响被摊薄。</li><li>产品组合以奶价最大化为目标,奶粉与乳脂价差变化时,全脂 / 脱脂比例会跟着调。</li><li>成本按「有挑战但可达到」的标准工厂设定,Fonterra 实际做得更好的部分留作公司利润。</li></ul></details>
+<details><summary>简化估算</summary><p>每 kgMS:全脂流约出 1.80 kg 全脂粉 + 0.08 kg AMF;脱脂流约出 1.30 kg 脱脂粉 + 0.67 kg 黄油 + 0.08 kg 酪乳粉;全脂流占 60%。按 FY26 平均参考产品价 4,256 美元/吨、汇率 1.72 校准:产品收入 14.26 − 成本 4.57 = 9.69。</p><p>敏感度:全脂粉每涨 100 美元/吨 ≈ <b>+0.19</b>;脱脂粉 ≈ <b>+0.09</b>;黄油 ≈ <b>+0.05</b>;新西兰元每升 1 美分 ≈ <b>−0.23</b>。公式估算比 Fonterra 当前 10.10 低 1.22,差在汇率对冲价、合同价相对拍卖的升水和产品组合。</p></details></section>
+<section><h2 id="px">产品价格<a href="/zh/#px">打开页面 →</a></h2>
+<details><summary>全脂奶粉 · GDT</summary><p>过去 5 个奶季的月均价、本季各期价格,以及未来 12 个月的期货曲线与统计区间。单位:美元/吨。</p></details>
+<details><summary>季节因子</summary><p>各月相对 12 个月中心均线的平均偏离。</p></details>
+<details><summary>各奶季</summary><p>数据:2021-08 至 2025-09 每月取第一场拍卖;之后为各场。模型:对数月均价去季节后做 AR(1) 均值回归(φ = 0.89,月残差 σ = 5.0%),季节因子按 12 个月中心均线估计;有期货的月份以期货价为中心、按模型方差画区间。</p></details></section>
+<section><h2 id="price">价格情景<a href="/zh/#price">打开页面 →</a></h2>
+<details><summary>价格情景 (各品种按来源权重混合)</summary><p>粘贴或修改价格 → 看混合价变化 → <b>应用到售价</b>。售价 = 基准售价 × (当前混合价 ÷ 基准混合价)。</p><p>价格单位 USD/吨;可从 Excel 直接复制。</p></details>
+<details><summary>当前价格(USD/吨)· 各来源最新一期</summary><p>灰色格子 = 该来源在这个品种上权重为 0,不参与混合。手工改的数字按今天的日期入历史库。</p></details>
+<details><summary>远月价格曲线(期货)</summary><p>按期货曲线的高低形状调整各月售价,价格水平仍按来源权重;没有期货的品种各月不变。</p></details>
+<details><summary>各品种的来源权重</summary><p>权重按比例计算,没有价格的来源自动让出权重。</p></details>
+<details><summary>历史价格库</summary><p>只显示最近 26 期,完整数据请导出。</p></details>
+<details><summary>中国进口成本与港口现货</summary><p>理论完税到港成本 =(国际价 + 海运保费)× 汇率 7.15 ×(1 + 关税)×(1 + 增值税 13%);新西兰原产按零关税。不含港杂、清关和贸易商加价。走势按国际基准最近两期判断。</p><p>关税:新西兰原产 0%(自贸协定);改为欧盟原产可在下表逐项设置</p></details>
+<details><summary>分港口仓库提货价(元/吨)</summary><p>公开渠道目前只找到乳业在线 11-20 的上海/广州报价;天津、青岛和进口全脂/脱脂的港口价都在付费周报(乳业在线现货周报的报价表是图片,卓创资讯需申请试阅)。拿到后在下面录入,或把截图发给 Claude 识读。</p><p> 品类用 WMP/SMP/WPC80/AMF/Butter/Whey</p></details>
+<details><summary>内蒙古青城乳业交易中心</summary><p>全国首家乳业大宗商品现货交易平台,2024-05-20 在呼和浩特开市;交易牧草饲料、生鲜乳、干乳制品等(2024-11 品类增至 9 种),方式为挂牌、竞价、产能预售。网站不允许自动读取,成交价需手工录入,或截图发给 Claude 识读后录入。</p><p>录入成交价时来源写「青城」,港口选最近的口岸或在品牌里注明「呼和浩特」。</p></details></section>
+<section><h2 id="nz">乳业总览<a href="/zh/#nz">打开页面 →</a></h2>
+<details><summary>Fonterra 收奶价格(NZD/kgMS,不含分红)</summary><p>虚线为预测。</p></details>
+<details><summary>奶量</summary><p>典型季节曲线(估算),用于把全季奶量分到各月</p></details>
+<details><summary>全国奶量长周期(1988/89 – 2025/26)</summary><p>2025/26 乳固体 <b>2,024</b> 百万 kg、奶量 <b>21.8</b> 十亿升,双双创纪录;每头 428 kgMS(2015/16 为 372)。</p><p>牧场从 1975/76 的 18,442 个减到 10,268 个,平均牛群从 113 头扩到 460 头:场更少、更大。</p></details>
+<details><summary>逐月奶质(牧群检测,2022/23 / 2023/24 / 2025/26)</summary><p>奶季前段奶多、组分稀,季末奶少、组分浓:全国乳脂从 10月的 45.2 升到 4月的 56.6 kg/kL。两家估算企业的原奶组分已按此设定。</p><p>牧群检测平均,比加工厂实收略低(全国实收 52.5 / 40.5 kg/kL)。</p></details>
+<details><summary>Fonterra 全境模型(按区域合并的工厂群)</summary><p>车间产能单位:吨/小时。先按公开报道估,再按「旺季能加工全部来奶」反推放大(Fonterra FY26 牛奶利用率 96.6%);西海岸奶源主要不属于 Fonterra,未计入。</p><p>奶量:Fonterra FY26 实际收奶 1,571 百万 kgMS,按 DairyNZ 2025/26 分地区乳固体 × 估算份额分到 6 个区域、按典型季节曲线分到月;原奶组分按各地区牧群检测逐月乳脂、蛋白(DairyNZ 2025/26 表 4.5)的季节形状,季均对齐全国加工口径 52.5 / 40.5 kg/kL 再按地区差异调整。产能:各区域车间 吨/小时 先按公开报道估,再放大到旺季能处理全部来奶(Fonterra FY26 牛奶利用率 96.6%)。售价按 FY26 平均参考产品价 4,256 美元/吨 × 汇率 1.72。奶价 9.69 为 2025/26 最终价;运营费用 1.30 元/kgMS 取年报。仅供演示。</p></details>
+<details><summary>各区域旺季负荷(反推)</summary><p>峰值日来奶 = 最高月份日均 × 1.04。旺季负荷 = 峰值日来奶 ÷ 区域内工厂峰值能力之和;各区域之间可以调奶(如北地奶运到怀卡托),所以单个区域超过 100% 不一定缺产能。全年平均负荷低是新西兰季节性奶源的常态。</p></details>
+<details><summary>各工厂负荷(反推)</summary><p>Fonterra 不公布单厂收奶量。这里把区域奶量按各厂峰值能力分摊,所以同一区域的工厂负荷相同;「估算」的能力按主要设备和产品推断,误差可能在 ±50%。</p></details></section>
+<section><h2 id="farms">牧场分布<a href="/zh/#farms">打开页面 →</a></h2>
+<details><summary>牧场分布</summary><p>44 个城镇的供奶户,奶车按示意道路汇入两座工厂;Rolleston 到 Hokitika 工厂 之间沿 KiwiRail Midland 线(经 Arthur's Pass、Otira 隧道)和 Hokitika 支线走火车。</p></details>
+<details><summary>供奶户最多的城镇</summary><p>农场位置按供奶户收件地址所在城镇汇总(近似位置,不含个人信息);道路与铁路为示意走向。 圆点大小 = 户数;距离按道路示意线 × 1.25 估算。</p></details></section>
+<section><h2 id="config">数位工厂<a href="/zh/#config">打开页面 →</a></h2>
+<details><summary>数字孪生-数位工厂产能模型</summary><p>按工厂组件与连线搭出整条工艺链:设备可拖动、可并联,物料流量与负荷来自当前方案的优化结果。点任意设备查看本月数字。</p></details></section>
+<section><h2 id="path">收益排名<a href="/zh/#path">打开页面 →</a></h2>
+<details><summary>收益排名</summary><p>不考虑工厂产能约束,按市场价格初步排序:原奶经分离后,蛋白流 + 脂肪流配对组合,估算每千克乳固体的边际收益(Stream Return)。</p><p>产品含乳糖多于原奶时为「承载体」:差额按乳糖价格外购;少于原奶时为「产生方」:多余渗透液按排放成本扣除。</p><p>本榜单为无产能约束的市场参考排序,实际产品组合以 乳固体网络 的优化结果为准(受工厂小时、需求、库存等约束)。</p></details>
+<details><summary>各产品单位口径</summary><p>耗蛋白 / 耗乳脂:沿配方链追到原奶、脱脂奶、稀奶油,扣掉副产的稀奶油或脱脂奶后,每单位成品实际消耗的量(含工艺损失)。链上变动成本 = 各道配方的加工成本按收率折算后相加,不含奶款。</p></details></section>
+<section><h2 id="demand">S&amp;OP · 需求计划<a href="/zh/#demand">打开页面 →</a></h2>
+<details><summary>需求计划与资源平衡</summary><p>启用后 12 个月联动求解:可提前生产建库存,承诺需求必须满足,缺口单独列出。</p></details>
+<details><summary>资源平衡:需求 / 生产 / 销售 / 库存</summary><p>蓝底 = 当月生产大于销售(提前生产建库存);黄底 = 动用库存;红字 = 缺口。单位随产品(MT 或 kL)。</p></details>
+<details><summary>Secure 与 Demand+</summary><p>Secure = 已下订单 + 销售协议;Demand+ = 未确认预测。</p></details>
+<details><summary>更新需求文件</summary><p>按月需求表(读第一张表的 Total Forecast 行)。当前:模拟需求(演示)</p></details>
+<details><summary>需求计划(可编辑)</summary><p>承诺(可多卖)= 至少卖这么多;承诺且封顶 = 同时是上限;仅上限 = 最多卖这么多。未列出的产品不受约束。</p></details></section>
+<section><h2 id="prod">S&amp;OP · 生产计划<a href="/zh/#prod">打开页面 →</a></h2>
+<details><summary>生产计划 (需求驱动计划 · 已锁定 0 格)</summary><p>表中数字是各配方每月的计划产量(主产品)。<b>改一格</b>即锁定该月产量并重算,其余由优化器补齐;<b>清空</b>一格即解锁。</p></details></section>
+<section><h2 id="inv">S&amp;OP · 库存<a href="/zh/#inv">打开页面 →</a></h2>
+<details><summary>成品库存 (月末,按售价计值 · Illustrative Data)</summary><p>假设每季重复,适合看稳态产销节奏。</p></details></section>
+<section><h2 id="mrp">S&amp;OP · 物料计划<a href="/zh/#mrp">打开页面 →</a></h2>
+<details><summary>包材与辅料 (库存快照 2026-07-28 · 计划 Aug-26 起 12 个月 · 按主生产计划逐规格展开)</summary><p>按周推演:库存按批次、按到期日先进先出;过期批次记为报废;与上一次到货相隔不足 14 天且效期 &gt; 90 天的合并到货。到货日 = 需求日 − 安全天数;下单日 = 到货日 − 提前期。采购量 = 缺口 + 安全库存,先满足最小起订量再按批量向上取整。</p><p>数量单位与物料单位一致,可直接粘贴表格。</p></details>
+<details><summary>物料清单</summary><p>只显示耗用金额最高的 60 个,用分类或搜索缩小范围。</p><p>斜体 = 推断值,待核对;空的提前期用默认值。</p></details>
+<details><summary>P073 · UHT Pack #06(EA)</summary><p>袋重未知,开袋效期不生效;0 = 不模拟。最短效期 365 天,批次 9 个。</p></details>
+<details><summary>产量对比:优化结果 vs 主生产计划(全季)</summary><p>红色 = 差异超过 30%。差异大的产品说明优化结果与主生产计划的取舍不同,可据此复核价格与产能参数。</p></details>
+<details><summary>每吨耗用从哪来</summary><p>每个成品规格的包材耗用 ÷ 该规格产量,再按各规格产量占比加权到模型产品。</p></details></section>
+<section><h2 id="arch">S&amp;OP · 程序架构<a href="/zh/#arch">打开页面 →</a></h2>
+<details><summary>程序架构(VE Diagram)</summary><p>从市场价格、原奶到产品组合与营收:每个方框是平台里的一个模块,点方框进入对应页面。</p><p>虚线框是接口:需求计划把每月销量承诺交给优化器,优化器的排产结果再交给物料计划展开包材辅料。</p></details></section>
+<section><h2 id="fin">财务<a href="/zh/#fin">打开页面 →</a></h2>
+<details><summary>全季利润 (扣奶款后 · Illustrative Data)</summary><p>保本奶价 =(边际贡献 − 运营费用)÷ 乳固体;奶价低于它才有利润。</p></details>
+<details><summary>按工厂(全季)</summary><p>营收记在出成品的工厂,不含上游成本和奶款,仅用于比较各成品线。</p></details></section>
+<section><h2 id="dash">报表<a href="/zh/#dash">打开页面 →</a></h2>
+<details><summary>工厂利用率(全季平均)</summary><p>白色竖线 = 参考利用率,悬停看各月。</p></details></section>
+<section><h2 id="scen">方案对比<a href="/zh/#scen">打开页面 →</a></h2>
+<details><summary>情景</summary><p>情景 = 一整套配置的快照(工厂、流向、配方、价格、供给、需求)。勾选 2–4 个并排比较,第一个勾选的是基准。</p></details></section>
+</main>
+<footer>© 2026 Dairy Digital Twin</footer>
+</body>
+</html>

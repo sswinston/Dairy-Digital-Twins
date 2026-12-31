@@ -1,0 +1,48 @@
+/* 说明收进「?」、手机版数位工厂整块缩放。由 index.html 与 zh/index.html 引用,见 tools/patch-ui.mjs */
+.nt-hide{display:none!important}
+.nt-q{display:inline-flex;align-items:center;justify-content:center;position:relative;width:18px;height:18px;margin:0 0 0 7px;padding:0;border:1.3px solid currentColor;border-radius:50%;background:none;color:rgba(255,255,255,.5);font:600 11px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:0;vertical-align:middle;cursor:pointer;flex:none;transition:color .15s,background .15s}
+.nt-q::after{content:"";position:absolute;inset:-11px}
+.nt-q:hover,.nt-q[aria-expanded=true]{color:#5fe0c0;background:rgba(95,224,192,.12)}
+.nt-q:focus-visible{outline:2px solid #5fe0c0;outline-offset:2px}
+.nt-pop{position:fixed;z-index:1200;box-sizing:border-box;width:min(420px,calc(100vw - 24px));max-height:min(60vh,460px);overflow:auto;padding:14px 16px 12px;border-radius:14px;background:#15242a;color:#d9e5e2;box-shadow:0 18px 50px rgba(0,0,0,.55),inset 0 0 0 1px rgba(255,255,255,.1);font-size:13.5px;line-height:1.65;overscroll-behavior:contain}
+.nt-pop p{margin:0 0 9px;color:inherit;font-size:inherit}
+.nt-pop b{color:#fff}
+.nt-pop a{color:#5fe0c0}
+.nt-pop .nt-more{display:inline-block;margin-top:2px;font-size:12.5px;text-decoration:none}
+.nt-only{padding-top:12px!important;padding-bottom:12px!important}
+.nt-only>h2,.nt-only>h3,.nt-only>h4{margin:0!important}
+.nt-gdt{margin:6px 0 0;font-size:13px;color:rgba(255,255,255,.55)}
+.nt-lv{display:flex;align-items:center;justify-content:center;min-width:40px;font-size:12px;color:rgba(255,255,255,.8);font-variant-numeric:tabular-nums}
+@media (max-width:760px){
+ .top-util .nt-idx{display:none}
+ .hp3{padding-top:0}
+ .hp3 .mkt-in{padding:22px 16px 20px}
+ .hp3 .mkt-head{display:flex;flex-direction:row;flex-wrap:nowrap;align-items:center;justify-content:space-between;gap:10px;margin:0}
+ .hp3 .mkt-head h2{font-size:22px;margin:0}
+ .hp3 .mkt-head .btn{flex:none;padding:5px 11px;font-size:12px;min-height:0}
+ .hp3 .p3{padding:0;margin:0}
+ .hp3 .p3-head{display:block;margin:0;padding:6px 0 0}
+ .hp3 .hp3-mon{font-size:12px;margin:0 0 4px;text-align:left}
+ .hp3 .p3-kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:0;width:100%}
+ .hp3 .p3-kpi>div{min-width:0;text-align:left}
+ .hp3 .p3-kpi span,.hp3 .p3-kpi i{font-size:10px;line-height:1.25}
+ .hp3 .p3-kpi b{font-size:15px;line-height:1.2}
+ .hp3 .p3-bar{display:flex;flex-wrap:nowrap;gap:5px;margin:8px 0;padding:0;overflow-x:auto}
+ .hp3 .p3-bar>span{display:none}
+ .hp3 .p3-bar .btn{flex:none;margin:0;padding:5px 9px;font-size:11.5px;min-height:0;white-space:nowrap}
+ /* 高度直接按屏宽给定,画布绝对定位铺满:不依赖 aspect-ratio 里的百分比高度 */
+ .hp3 .p3-stage{height:calc(60vw + 40px)!important;min-height:0!important;aspect-ratio:auto!important;margin:0 -16px;border-radius:0;overflow:hidden!important}
+ .hp3 #p3Svg{position:absolute;top:0;left:0;width:100%!important;height:calc(100% - 40px)!important;min-width:0!important}
+ .hp3 #homeP3:not(.hp3-land) .hp3-zoom{right:50%;bottom:0;transform:translateX(50%) scale(.82);transform-origin:center bottom;background:none;border:0;box-shadow:none}
+ .hp3 .hp3-land .p3-stage{margin:0;height:100%!important}
+ .hp3 .hp3-land #p3Svg{height:100%!important}
+ .hp3 .p3-foot{display:block;margin:6px 0 0;padding:0}
+ .hp3 .p3-leg{display:flex;flex-wrap:wrap;gap:2px 10px;margin:0;font-size:10.5px}
+ .hp3 .p3-cap,.hp3 .p3-steps,.hp3 .p3-prog{display:none}
+ /* 播放导览或选中某个区域时,才显示该区域的名称 */
+ .hp3 .p3-foot:has(.p3-steps button.on:not([data-z=all])) .p3-cap{display:block;margin:6px 0 0}
+ .hp3 .p3-cap h3{font-size:14px;margin:0}
+ /* 数位工厂页:竖屏也先看到整座工厂 */
+ #work>.p3 .p3-stage,.p3-stage:not(.hp3 *){overflow:hidden}
+ .p3-stage:not(.hp3 *) #p3Svg{min-width:0}
+}
