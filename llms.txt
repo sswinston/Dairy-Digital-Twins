@@ -26,5 +26,6 @@ Usage: you may index these pages and quote them with attribution to aidairy.co.n
 
 - [Dairy prices (JSON)](https://aidairy.co.nz/data/prices.json): commodity prices in USD/t by source, plus the SGX-NZX futures curve.
 - [Market news (JSON)](https://aidairy.co.nz/data/news.json): weekly digest and news summaries in English and Chinese, with source links.
+- [Dairy Weekly Report](https://aidairy.co.nz/report/): weekly GDT results, farmgate milk price outlook, commodity prices, futures curve and dairy news (Chinese: https://aidairy.co.nz/zh/report/).
 - [OpenAPI description](https://aidairy.co.nz/openapi.json)
 - [Agent skill](https://aidairy.co.nz/.well-known/agent-skills/dairy-market-data/SKILL.md)

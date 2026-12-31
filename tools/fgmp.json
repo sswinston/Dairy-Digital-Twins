@@ -1,0 +1,1279 @@
+{
+ "asOf": "2026-11-30",
+ "seasons": [
+  [
+   "2016/17",
+   4.25,
+   4.25,
+   4.25,
+   6.12
+  ],
+  [
+   "2017/18",
+   6.5,
+   6.5,
+   6.5,
+   6.69
+  ],
+  [
+   "2018/19",
+   6.75,
+   6.75,
+   6.75,
+   6.35
+  ],
+  [
+   "2019/20",
+   6.75,
+   6.25,
+   7.25,
+   7.14
+  ],
+  [
+   "2020/21",
+   6.15,
+   5.4,
+   6.9,
+   7.54
+  ],
+  [
+   "2021/22",
+   8.0,
+   7.25,
+   8.75,
+   9.3
+  ],
+  [
+   "2022/23",
+   9.0,
+   8.25,
+   9.75,
+   8.22
+  ],
+  [
+   "2023/24",
+   8.0,
+   7.25,
+   8.75,
+   7.83
+  ],
+  [
+   "2024/25",
+   8.0,
+   7.25,
+   8.75,
+   10.16
+  ],
+  [
+   "2025/26",
+   10.0,
+   8.0,
+   11.0,
+   9.69
+  ]
+ ],
+ "seasonsNote": "开季预测(中值、区间下限、上限)与最终奶价,NZD/kgMS。2016/17–2018/19 开季只给单一数字。最终奶价取 interest.co.nz 付款历史表。",
+ "current": {
+  "season": "2026/27",
+  "path": [
+   [
+    "2026-05-28",
+    9.5,
+    8.0,
+    11.0,
+    "开季预测"
+   ],
+   [
+    "2026-07-13",
+    9.25,
+    8.0,
+    10.5,
+    "下调上限:需求偏弱"
+   ],
+   [
+    "2026-09-21",
+    9.5,
+    8.5,
+    10.5,
+    "WMP/SMP 拍卖价回升"
+   ],
+   [
+    "2026-10-30",
+    9.75,
+    9.0,
+    10.5,
+    "WMP、SMP 近两场分别涨约 5%、7%"
+   ],
+   [
+    "2026-11-20",
+    10.1,
+    9.6,
+    10.6,
+    "奶粉需求强,脂类走弱部分抵消"
+   ]
+  ]
+ },
+ "forecasters": [
+  {
+   "id": "westpac",
+   "name": "Westpac",
+   "type": "银行",
+   "who": "Paul Clark",
+   "past": [
+    9.3,
+    8.2,
+    7.9,
+    10.3,
+    9.8
+   ],
+   "now": 10.25,
+   "date": "2026-11-27",
+   "src": "https://www.interest.co.nz/rural-data/dairy-industry-payout-history"
+  },
+  {
+   "id": "anz",
+   "name": "ANZ",
+   "type": "银行",
+   "who": "Matt Dilly",
+   "past": [
+    9.3,
+    8.2,
+    7.85,
+    10.0,
+    9.85
+   ],
+   "now": 9.8,
+   "date": "2026-09-24",
+   "src": "https://www.anz.co.nz/content/dam/anzconz/documents/economics-and-market-research/2026/ANZ-Milk-Price-Forecast-Update-20260924.pdf"
+  },
+  {
+   "id": "bnz",
+   "name": "BNZ",
+   "type": "银行",
+   "who": "Doug Steel",
+   "past": [
+    null,
+    8.2,
+    7.9,
+    10.0,
+    9.5
+   ],
+   "now": 10.0,
+   "date": "2026-10-26",
+   "src": "https://dairynews.today/news/bnz_raises_new_zealand_milk_price_forecast_to_10_kgms_as_powder_prices_climb_2366265.html"
+  },
+  {
+   "id": "nzx",
+   "name": "NZX",
+   "type": "交易所",
+   "who": "奶价预测(期货)",
+   "past": [
+    null,
+    8.31,
+    7.68,
+    10.41,
+    9.74
+   ],
+   "now": 10.55,
+   "date": "2026-11-05",
+   "src": "https://www.interest.co.nz/rural-data/dairy-industry-payout-history"
+  },
+  {
+   "id": "asb",
+   "name": "ASB",
+   "type": "银行",
+   "who": "Chris Tennent-Brown",
+   "past": [
+    9.5,
+    8.1,
+    8.0,
+    10.25,
+    9.5
+   ],
+   "now": 9.25,
+   "date": "2025-12-17",
+   "stale": true,
+   "src": "https://www.interest.co.nz/rural-data/dairy-industry-payout-history"
+  },
+  {
+   "id": "rabo",
+   "name": "Rabobank",
+   "type": "银行",
+   "who": "Emma Higgins",
+   "past": [
+    null,
+    8.5,
+    7.8,
+    10.0,
+    9.5
+   ],
+   "now": 10.0,
+   "date": "2026-09-14",
+   "src": "https://www.rabobank.co.nz/media-releases/2026/25052026-new-dairy-season-expected-to-feature-high-milk-price-and-higher-costs-rabobank"
+  }
+ ],
+ "pastSeasons": [
+  "2021/22",
+  "2022/23",
+  "2023/24",
+  "2024/25",
+  "2025/26"
+ ],
+ "pastNote": "2022/23–2025/26 取自 interest.co.nz 预测表的记录值(没写记录时点,多为季中后期);2021/22 取各行 2022 年 5 月(季末前)发布的预测:Westpac 9.30(5-18)、ANZ 9.30(5-6)、ASB 9.50(5-18)。BNZ、Rabobank、NZX 没找到 2021/22 同期的公开数字,只算 4 季。",
+ "formula": {
+  "fx": 1.72,
+  "wmpShare": 0.6,
+  "cost": 4.57,
+  "calib": "按 FY26 平均参考产品价 4,256 美元/吨、汇率 1.72 校准:产品收入 14.26 − 成本 4.57 = 9.69"
+ },
+ "links": [
+  [
+   "Fonterra 上调 2026/27 预测(2026-11-20)",
+   "https://www.fonterra.com/nz/en/our-stories/media/fonterra-increases-fy27-forecast-farmgate-milk-price.html"
+  ],
+  [
+   "interest.co.nz 奶价历史与机构预测",
+   "https://www.interest.co.nz/rural-data/dairy-industry-payout-history"
+  ],
+  [
+   "Westpac Agri Bites 2026-07-31",
+   "https://assets.dam.westpac.co.nz/is/content/wnzl/dist/all-of-bank/economic-reports/agri/Agri_310726-Agri-Bites_report_31Jul26.pdf"
+  ],
+  [
+   "Rabobank 新季展望 2026-05-25",
+   "https://www.rabobank.co.nz/media-releases/2026/25052026-new-dairy-season-expected-to-feature-high-milk-price-and-higher-costs-rabobank"
+  ],
+  [
+   "BNZ 上调至 10 元(2026-10-26)",
+   "https://dairynews.today/news/bnz_raises_new_zealand_milk_price_forecast_to_10_kgms_as_powder_prices_climb_2366265.html"
+  ],
+  [
+   "Westpac NZ Dairy Update 2022-05-18",
+   "https://www.westpaciq.com.au/economics/2022/05/nz-dairy-update-18-may-2022/"
+  ],
+  [
+   "ANZ 奶价预测 2022-05-06",
+   "https://www.anz.co.nz/content/dam/anzconz/documents/economics-and-market-research/2022/ANZ-Farmgate-Milk-Price-Forecast-20220506.pdf"
+  ],
+  [
+   "ASB Dairy Update 2022-05-18",
+   "https://www.asb.co.nz/documents/economic-research/rural-economic-note/fonterra-milk-price-update-180522.html"
+  ]
+ ],
+ "revisions": [
+  [
+   "westpac",
+   "2021/22",
+   "2021-04-21",
+   8.0,
+   "https://www.odt.co.nz/business/banks-raise-milk-price-forecasts-after-auction-cn3rgfhm"
+  ],
+  [
+   "westpac",
+   "2021/22",
+   "2021-10-15",
+   8.5,
+   "https://www.nzherald.co.nz/business/nz-milk-prices-heading-towards-a-record-high-say-economists/4UETTX2522PEJLQB2DQPHFSZTQ/"
+  ],
+  [
+   "westpac",
+   "2021/22",
+   "2022-01-26",
+   9.5,
+   "https://www.nzherald.co.nz/business/dairy-prices-jump-at-gdt-auction-westpac-picks-950-milk-price/GJ7KOUHAUF7IXNH7PN2CGQQPVY/"
+  ],
+  [
+   "westpac",
+   "2021/22",
+   "2022-05-18",
+   9.3,
+   "https://www.westpaciq.com.au/economics/2022/05/nz-dairy-update-18-may-2022/"
+  ],
+  [
+   "asb",
+   "2021/22",
+   "2021-04-21",
+   7.5,
+   "https://www.odt.co.nz/business/banks-raise-milk-price-forecasts-after-auction-cn3rgfhm"
+  ],
+  [
+   "asb",
+   "2021/22",
+   "2021-10-20",
+   8.75,
+   "https://www.asb.co.nz/documents/economic-research/rural-economic-note/global-dairy-trade-auction-201021.html"
+  ],
+  [
+   "asb",
+   "2021/22",
+   "2022-01-19",
+   9.1,
+   "https://www.asb.co.nz/documents/economic-research/commodities-weekly/commodities-weekly-190122.html"
+  ],
+  [
+   "asb",
+   "2021/22",
+   "2022-05-18",
+   9.5,
+   "https://www.asb.co.nz/documents/economic-research/rural-economic-note/fonterra-milk-price-update-180522.html"
+  ],
+  [
+   "anz",
+   "2021/22",
+   "2021-03-03",
+   7.3,
+   "https://www.interest.co.nz/rural-news/109343/westpac-economists-have-raised-their-farmgate-milk-price-forecast-790-while-anz"
+  ],
+  [
+   "anz",
+   "2021/22",
+   "2021-12-02",
+   8.8,
+   "https://www.nzherald.co.nz/the-country/news/milk-prices-expected-to-reach-record-levels/XL7KXKKMYDDDVMO2I6QQYC43UA/"
+  ],
+  [
+   "anz",
+   "2021/22",
+   "2022-03-01",
+   9.3,
+   "https://www.ruralnewsgroup.co.nz/rural-news/rural-general-news/outlook-mostly-positive-banks"
+  ],
+  [
+   "anz",
+   "2021/22",
+   "2022-05-06",
+   9.3,
+   "https://www.anz.co.nz/content/dam/anzconz/documents/economics-and-market-research/2022/ANZ-Farmgate-Milk-Price-Forecast-20220506.pdf"
+  ],
+  [
+   "westpac",
+   "2022/23",
+   "2022-05-18",
+   9.25,
+   "https://www.westpaciq.com.au/economics/2022/05/nz-dairy-update-18-may-2022/"
+  ],
+  [
+   "westpac",
+   "2022/23",
+   "2022-08-17",
+   9.25,
+   "https://www.nzherald.co.nz/the-country/news/why-banks-are-sticking-with-their-milk-price-forecasts-after-another-fall-in-gdt/RIWM7ZRYO3HASRJA64MXHOGQBU"
+  ],
+  [
+   "westpac",
+   "2022/23",
+   "2023-03-08",
+   8.75,
+   "https://assets.dam.westpac.co.nz/is/content/wnzl/dist/all-of-bank/economic-reports/agri/Agri_Dairy-Update_report_08Mar23.pdf"
+  ],
+  [
+   "anz",
+   "2022/23",
+   "2021-12-02",
+   8.0,
+   "https://www.nzherald.co.nz/the-country/news/milk-prices-expected-to-reach-record-levels/XL7KXKKMYDDDVMO2I6QQYC43UA/"
+  ],
+  [
+   "anz",
+   "2022/23",
+   "2022-03-01",
+   8.4,
+   "https://www.ruralnewsgroup.co.nz/rural-news/rural-general-news/outlook-mostly-positive-banks"
+  ],
+  [
+   "anz",
+   "2022/23",
+   "2022-05-06",
+   8.5,
+   "https://www.anz.co.nz/content/dam/anzconz/documents/economics-and-market-research/2022/ANZ-Farmgate-Milk-Price-Forecast-20220506.pdf"
+  ],
+  [
+   "anz",
+   "2022/23",
+   "2022-08-17",
+   8.5,
+   "https://www.nzherald.co.nz/the-country/news/why-banks-are-sticking-with-their-milk-price-forecasts-after-another-fall-in-gdt/RIWM7ZRYO3HASRJA64MXHOGQBU"
+  ],
+  [
+   "asb",
+   "2022/23",
+   "2022-05-18",
+   9.2,
+   "https://www.asb.co.nz/documents/economic-research/rural-economic-note/fonterra-milk-price-update-180522.html"
+  ],
+  [
+   "asb",
+   "2022/23",
+   "2022-08-17",
+   10.0,
+   "https://www.nzherald.co.nz/the-country/news/why-banks-are-sticking-with-their-milk-price-forecasts-after-another-fall-in-gdt/RIWM7ZRYO3HASRJA64MXHOGQBU"
+  ],
+  [
+   "bnz",
+   "2022/23",
+   "2022-08-17",
+   8.9,
+   "https://www.nzherald.co.nz/the-country/news/why-banks-are-sticking-with-their-milk-price-forecasts-after-another-fall-in-gdt/RIWM7ZRYO3HASRJA64MXHOGQBU"
+  ],
+  [
+   "rabo",
+   "2022/23",
+   "2022-06-15",
+   9.0,
+   "https://www.rabobank.co.nz/content/dam/ranz/ranz-website-images/rbnz-files/pdf/agribusiness-monthly/2022/nz-agribusiness-monthly-june-2022.pdf"
+  ],
+  [
+   "rabo",
+   "2022/23",
+   "2022-08-17",
+   9.0,
+   "https://www.nzherald.co.nz/the-country/news/why-banks-are-sticking-with-their-milk-price-forecasts-after-another-fall-in-gdt/RIWM7ZRYO3HASRJA64MXHOGQBU"
+  ],
+  [
+   "rabo",
+   "2022/23",
+   "2023-03-13",
+   8.5,
+   "https://www.farmersweekly.co.nz/markets/rabobank-cuts-milk-price-forecast/"
+  ],
+  [
+   "westpac",
+   "2023/24",
+   "2023-03-08",
+   10.0,
+   "https://assets.dam.westpac.co.nz/is/content/wnzl/dist/all-of-bank/economic-reports/agri/Agri_Dairy-Update_report_08Mar23.pdf"
+  ],
+  [
+   "westpac",
+   "2023/24",
+   "2023-05-31",
+   10.0,
+   "https://www.nzherald.co.nz/the-country/news/202324-milk-price-of-8kg-will-be-a-pinch-for-farmers/VSVOHL74HBAHTLPUUATMQCNXRM/"
+  ],
+  [
+   "westpac",
+   "2023/24",
+   "2023-07-20",
+   8.9,
+   "https://www.interest.co.nz/rural-news/123130/anz-economists-expect-gradual-lift-dairy-commodity-prices-not-large-proportion"
+  ],
+  [
+   "westpac",
+   "2023/24",
+   "2023-08-09",
+   7.5,
+   "https://www.farmersweekly.co.nz/markets/asb-slashes-forecast-following-terrible-gdt/"
+  ],
+  [
+   "westpac",
+   "2023/24",
+   "2023-10-18",
+   7.25,
+   "https://www.interest.co.nz/rural-news/124830/economists-are-upgrading-their-milk-price-forecasts-again-after-further-recovery"
+  ],
+  [
+   "anz",
+   "2023/24",
+   "2023-04-04",
+   8.5,
+   "https://www.ruralnewsgroup.co.nz/dairy-news/dairy-general-news/wide-ranging-milk-price-forecast-for-new-season"
+  ],
+  [
+   "anz",
+   "2023/24",
+   "2023-07-20",
+   7.75,
+   "https://www.interest.co.nz/rural-news/123130/anz-economists-expect-gradual-lift-dairy-commodity-prices-not-large-proportion"
+  ],
+  [
+   "anz",
+   "2023/24",
+   "2023-08-10",
+   7.15,
+   "https://www.nzherald.co.nz/the-country/news/anz-takes-a-knife-to-its-milk-price-forecast/JOCUF5VVJZH73KTUIXM64SV6IU/"
+  ],
+  [
+   "anz",
+   "2023/24",
+   "2024-04-19",
+   7.85,
+   "https://www.anz.co.nz/content/dam/anzconz/documents/economics-and-market-research/2024/ANZ-AgriFocus-20240419.pdf"
+  ],
+  [
+   "asb",
+   "2023/24",
+   "2023-04-04",
+   7.0,
+   "https://www.ruralnewsgroup.co.nz/dairy-news/dairy-general-news/wide-ranging-milk-price-forecast-for-new-season"
+  ],
+  [
+   "asb",
+   "2023/24",
+   "2023-08-17",
+   6.6,
+   "https://www.farmersweekly.co.nz/markets/asb-slashes-forecast-following-terrible-gdt/"
+  ],
+  [
+   "asb",
+   "2023/24",
+   "2023-10-18",
+   7.35,
+   "https://www.interest.co.nz/rural-news/124830/economists-are-upgrading-their-milk-price-forecasts-again-after-further-recovery"
+  ],
+  [
+   "asb",
+   "2023/24",
+   "2024-05-14",
+   7.9,
+   "https://dairynews.today/global/news/dairy-market-analysts-forecast-8-plus-farmgate-milk-price-for-2025-season-.html"
+  ],
+  [
+   "rabo",
+   "2023/24",
+   "2023-05-31",
+   8.2,
+   "https://www.nzherald.co.nz/the-country/news/202324-milk-price-of-8kg-will-be-a-pinch-for-farmers/VSVOHL74HBAHTLPUUATMQCNXRM/"
+  ],
+  [
+   "rabo",
+   "2023/24",
+   "2023-12-07",
+   7.75,
+   "https://www.rabobank.co.nz/media-releases/2023/071223-improving-dairy-prices-expected-in-2024"
+  ],
+  [
+   "anz",
+   "2024/25",
+   "2024-04-19",
+   8.5,
+   "https://www.anz.co.nz/content/dam/anzconz/documents/economics-and-market-research/2024/ANZ-AgriFocus-20240419.pdf"
+  ],
+  [
+   "anz",
+   "2024/25",
+   "2024-09-10",
+   9.0,
+   "https://www.odt.co.nz/rural-life/dairy/banks-boost-milk-price-forecasts"
+  ],
+  [
+   "asb",
+   "2024/25",
+   "2024-05-14",
+   8.35,
+   "https://dairynews.today/global/news/dairy-market-analysts-forecast-8-plus-farmgate-milk-price-for-2025-season-.html"
+  ],
+  [
+   "asb",
+   "2024/25",
+   "2024-09-10",
+   8.6,
+   "https://www.odt.co.nz/rural-life/dairy/banks-boost-milk-price-forecasts"
+  ],
+  [
+   "asb",
+   "2024/25",
+   "2024-11-20",
+   9.75,
+   "https://www.interest.co.nz/rural-news/130856/following-another-strong-dairy-auction-westpac-economists-now-have-highest-milk"
+  ],
+  [
+   "rabo",
+   "2024/25",
+   "2024-05-14",
+   8.4,
+   "https://dairynews.today/global/news/dairy-market-analysts-forecast-8-plus-farmgate-milk-price-for-2025-season-.html"
+  ],
+  [
+   "rabo",
+   "2024/25",
+   "2024-09-10",
+   8.6,
+   "https://www.odt.co.nz/rural-life/dairy/banks-boost-milk-price-forecasts"
+  ],
+  [
+   "rabo",
+   "2024/25",
+   "2025-03-06",
+   10.0,
+   "https://www.rabobank.co.nz/media-releases/2025/060325-dairy-prices-expected-to-remain-elevated-despite-modest-global-supply-growth-rabobank-dairy-quarterly-report"
+  ],
+  [
+   "westpac",
+   "2024/25",
+   "2024-05-14",
+   8.4,
+   "https://dairynews.today/global/news/dairy-market-analysts-forecast-8-plus-farmgate-milk-price-for-2025-season-.html"
+  ],
+  [
+   "westpac",
+   "2024/25",
+   "2024-09-10",
+   8.7,
+   "https://www.odt.co.nz/rural-life/dairy/banks-boost-milk-price-forecasts"
+  ],
+  [
+   "westpac",
+   "2024/25",
+   "2024-11-20",
+   10.0,
+   "https://www.interest.co.nz/rural-news/130856/following-another-strong-dairy-auction-westpac-economists-now-have-highest-milk"
+  ],
+  [
+   "westpac",
+   "2024/25",
+   "2025-02-11",
+   10.3,
+   "https://library.westpaciq.com.au/content/dam/public/westpaciq/secure/economics/documents/nz/2025/02/Agri_110225-Dairy-Update_report_11Feb25.pdf"
+  ],
+  [
+   "bnz",
+   "2024/25",
+   "2024-06-18",
+   8.2,
+   "https://odt.co.nz/rural-life/dairy/forecast-milk-price-cautious"
+  ],
+  [
+   "bnz",
+   "2024/25",
+   "2024-09-10",
+   8.5,
+   "https://www.odt.co.nz/rural-life/dairy/banks-boost-milk-price-forecasts"
+  ],
+  [
+   "bnz",
+   "2024/25",
+   "2024-11-13",
+   9.75,
+   "https://www.interest.co.nz/rural-news/130738/bnz-economists-raise-their-forecast-farmgate-milk-price-975-back-buoyant-global"
+  ],
+  [
+   "nzx",
+   "2024/25",
+   "2024-05-14",
+   8.25,
+   "https://dairynews.today/global/news/dairy-market-analysts-forecast-8-plus-farmgate-milk-price-for-2025-season-.html"
+  ],
+  [
+   "westpac",
+   "2025/26",
+   "2025-02-11",
+   10.0,
+   "https://library.westpaciq.com.au/content/dam/public/westpaciq/secure/economics/documents/nz/2025/02/Agri_110225-Dairy-Update_report_11Feb25.pdf"
+  ],
+  [
+   "westpac",
+   "2025/26",
+   "2025-05-22",
+   10.0,
+   "https://www.farmersweekly.co.nz/markets/banks-expect-conservative-fonterra-forecast/"
+  ],
+  [
+   "rabo",
+   "2025/26",
+   "2025-05-22",
+   9.5,
+   "https://www.farmersweekly.co.nz/markets/banks-expect-conservative-fonterra-forecast/"
+  ],
+  [
+   "asb",
+   "2025/26",
+   "2025-05-22",
+   9.75,
+   "https://www.farmersweekly.co.nz/markets/banks-expect-conservative-fonterra-forecast/"
+  ],
+  [
+   "nzx",
+   "2025/26",
+   "2025-05-22",
+   9.5,
+   "https://www.farmersweekly.co.nz/markets/banks-expect-conservative-fonterra-forecast/"
+  ],
+  [
+   "bnz",
+   "2025/26",
+   "2025-08-12",
+   10.25,
+   "https://ruralnewsgroup.co.nz/rural-news/rural-general-news/bnz-raises-2025-26-milk-price-forecast-to-10-25-kgms"
+  ],
+  [
+   "bnz",
+   "2025/26",
+   "2025-11-25",
+   9.5,
+   "https://www.ruralnewsgroup.co.nz/dairy-news/dairy-general-news/bnz-economist-says-10-dollar-milk-price-unlikely-2025-26"
+  ],
+  [
+   "anz",
+   "2025/26",
+   "2025-11-21",
+   9.65,
+   "https://livenews.co.nz/2025/11/21/weakening-trend-sees-anz-bank-cuts-its-farmgate-milk-price-by-3-5-percent/"
+  ],
+  [
+   "nzx",
+   "2025/26",
+   "2025-11-21",
+   9.49,
+   "https://livenews.co.nz/2025/11/21/weakening-trend-sees-anz-bank-cuts-its-farmgate-milk-price-by-3-5-percent/"
+  ],
+  [
+   "anz",
+   "2025/26",
+   "2026-02-10",
+   9.5,
+   "https://www.anz.co.nz/content/dam/anzconz/documents/economics-and-market-research/2026/ANZ-Milk-Price-Forecast-Update-20260210.pdf"
+  ],
+  [
+   "anz",
+   "2025/26",
+   "2026-04-14",
+   9.85,
+   "https://www.ruralnewsgroup.co.nz/dairy-news/dairy-general-news/nz-dairy-milk-price-forecast-anz-2026"
+  ],
+  [
+   "westpac",
+   "2022/23",
+   "2023-05-31",
+   8.2,
+   "https://www.interest.co.nz/rural-data/dairy-industry-payout-history",
+   "approx"
+  ],
+  [
+   "westpac",
+   "2023/24",
+   "2024-05-31",
+   7.9,
+   "https://www.interest.co.nz/rural-data/dairy-industry-payout-history",
+   "approx"
+  ],
+  [
+   "westpac",
+   "2024/25",
+   "2025-05-31",
+   10.3,
+   "https://www.interest.co.nz/rural-data/dairy-industry-payout-history",
+   "approx"
+  ],
+  [
+   "westpac",
+   "2025/26",
+   "2026-05-31",
+   9.8,
+   "https://www.interest.co.nz/rural-data/dairy-industry-payout-history",
+   "approx"
+  ],
+  [
+   "anz",
+   "2022/23",
+   "2023-05-31",
+   8.2,
+   "https://www.interest.co.nz/rural-data/dairy-industry-payout-history",
+   "approx"
+  ],
+  [
+   "anz",
+   "2023/24",
+   "2024-05-31",
+   7.85,
+   "https://www.interest.co.nz/rural-data/dairy-industry-payout-history",
+   "approx"
+  ],
+  [
+   "anz",
+   "2024/25",
+   "2025-05-31",
+   10.0,
+   "https://www.interest.co.nz/rural-data/dairy-industry-payout-history",
+   "approx"
+  ],
+  [
+   "anz",
+   "2025/26",
+   "2026-05-31",
+   9.85,
+   "https://www.interest.co.nz/rural-data/dairy-industry-payout-history",
+   "approx"
+  ],
+  [
+   "bnz",
+   "2022/23",
+   "2023-05-31",
+   8.2,
+   "https://www.interest.co.nz/rural-data/dairy-industry-payout-history",
+   "approx"
+  ],
+  [
+   "bnz",
+   "2023/24",
+   "2024-05-31",
+   7.9,
+   "https://www.interest.co.nz/rural-data/dairy-industry-payout-history",
+   "approx"
+  ],
+  [
+   "bnz",
+   "2024/25",
+   "2025-05-31",
+   10.0,
+   "https://www.interest.co.nz/rural-data/dairy-industry-payout-history",
+   "approx"
+  ],
+  [
+   "bnz",
+   "2025/26",
+   "2026-05-31",
+   9.5,
+   "https://www.interest.co.nz/rural-data/dairy-industry-payout-history",
+   "approx"
+  ],
+  [
+   "nzx",
+   "2022/23",
+   "2023-05-31",
+   8.31,
+   "https://www.interest.co.nz/rural-data/dairy-industry-payout-history",
+   "approx"
+  ],
+  [
+   "nzx",
+   "2023/24",
+   "2024-05-31",
+   7.68,
+   "https://www.interest.co.nz/rural-data/dairy-industry-payout-history",
+   "approx"
+  ],
+  [
+   "nzx",
+   "2024/25",
+   "2025-05-31",
+   10.41,
+   "https://www.interest.co.nz/rural-data/dairy-industry-payout-history",
+   "approx"
+  ],
+  [
+   "nzx",
+   "2025/26",
+   "2026-05-31",
+   9.74,
+   "https://www.interest.co.nz/rural-data/dairy-industry-payout-history",
+   "approx"
+  ],
+  [
+   "asb",
+   "2022/23",
+   "2023-05-31",
+   8.1,
+   "https://www.interest.co.nz/rural-data/dairy-industry-payout-history",
+   "approx"
+  ],
+  [
+   "asb",
+   "2023/24",
+   "2024-05-31",
+   8.0,
+   "https://www.interest.co.nz/rural-data/dairy-industry-payout-history",
+   "approx"
+  ],
+  [
+   "asb",
+   "2024/25",
+   "2025-05-31",
+   10.25,
+   "https://www.interest.co.nz/rural-data/dairy-industry-payout-history",
+   "approx"
+  ],
+  [
+   "asb",
+   "2025/26",
+   "2026-05-31",
+   9.5,
+   "https://www.interest.co.nz/rural-data/dairy-industry-payout-history",
+   "approx"
+  ],
+  [
+   "rabo",
+   "2022/23",
+   "2023-05-31",
+   8.5,
+   "https://www.interest.co.nz/rural-data/dairy-industry-payout-history",
+   "approx"
+  ],
+  [
+   "rabo",
+   "2023/24",
+   "2024-05-31",
+   7.8,
+   "https://www.interest.co.nz/rural-data/dairy-industry-payout-history",
+   "approx"
+  ],
+  [
+   "rabo",
+   "2024/25",
+   "2025-05-31",
+   10.0,
+   "https://www.interest.co.nz/rural-data/dairy-industry-payout-history",
+   "approx"
+  ],
+  [
+   "rabo",
+   "2025/26",
+   "2026-05-31",
+   9.5,
+   "https://www.interest.co.nz/rural-data/dairy-industry-payout-history",
+   "approx"
+  ]
+ ],
+ "fonterraPaths": {
+  "2021/22": [
+   [
+    "2021-05-27",
+    8.0,
+    7.25,
+    8.75
+   ],
+   [
+    "2021-12-02",
+    8.4,
+    7.9,
+    8.9
+   ],
+   [
+    "2022-02-15",
+    9.2,
+    8.9,
+    9.5
+   ],
+   [
+    "2022-03-15",
+    9.6,
+    9.3,
+    9.9
+   ],
+   [
+    "2022-05-09",
+    9.3,
+    9.1,
+    9.5
+   ]
+  ],
+  "2022/23": [
+   [
+    "2022-05-26",
+    9.0,
+    8.25,
+    9.75
+   ],
+   [
+    "2022-08-15",
+    9.5,
+    8.75,
+    10.25
+   ],
+   [
+    "2022-12-15",
+    9.25,
+    8.75,
+    9.75
+   ],
+   [
+    "2023-03-08",
+    8.5,
+    8.2,
+    8.8
+   ],
+   [
+    "2023-05-25",
+    8.2,
+    8.2,
+    8.2
+   ]
+  ],
+  "2023/24": [
+   [
+    "2023-05-25",
+    8.0,
+    7.25,
+    8.75
+   ],
+   [
+    "2023-08-08",
+    7.0,
+    6.25,
+    7.75
+   ],
+   [
+    "2023-08-17",
+    6.75,
+    6.0,
+    7.5
+   ],
+   [
+    "2023-10-18",
+    7.25,
+    6.5,
+    8.0
+   ],
+   [
+    "2024-05-30",
+    7.8,
+    7.7,
+    7.9
+   ]
+  ],
+  "2024/25": [
+   [
+    "2024-05-30",
+    8.0,
+    7.25,
+    8.75
+   ],
+   [
+    "2024-09-10",
+    8.5,
+    7.75,
+    9.25
+   ],
+   [
+    "2024-11-12",
+    9.5,
+    9.0,
+    10.0
+   ]
+  ],
+  "2025/26": [
+   [
+    "2025-05-29",
+    10.0,
+    8.0,
+    11.0
+   ],
+   [
+    "2025-11-25",
+    10.0,
+    9.0,
+    11.0
+   ],
+   [
+    "2026-04-14",
+    9.7,
+    9.7,
+    9.7
+   ]
+  ]
+ },
+ "fonterraPathNote": "Fonterra 历史修订只列了找到出处的几次(2022/23 12 月 9.25、2026-04 约 9.70 由新闻反推);2022/23、2025/26 部分区间为推断。",
+ "shocks": [
+  {
+   "when": "2023-08",
+   "title": "GDT 8 月 1 日、15 日连跌,15 日指数 −7.4%,全脂粉 −10.9%(2018 年以来最低)",
+   "moves": [
+    [
+     "anz",
+     "2023-08-10",
+     7.75,
+     7.15
+    ],
+    [
+     "westpac",
+     "2023-08-09",
+     8.9,
+     7.5
+    ],
+    [
+     "fonterra",
+     "2023-08-08",
+     8.0,
+     7.0
+    ],
+    [
+     "asb",
+     "2023-08-17",
+     7.0,
+     6.6
+    ],
+    [
+     "fonterra",
+     "2023-08-17",
+     7.0,
+     6.75
+    ]
+   ],
+   "final": 7.83,
+   "src": "https://www.farmersweekly.co.nz/markets/asb-slashes-forecast-following-terrible-gdt/"
+  },
+  {
+   "when": "2024-11",
+   "title": "GDT 9–11 月接连走强,各行和 Fonterra 在一周内集中上调",
+   "moves": [
+    [
+     "fonterra",
+     "2024-11-12",
+     8.5,
+     9.5
+    ],
+    [
+     "bnz",
+     "2024-11-13",
+     8.5,
+     9.75
+    ],
+    [
+     "westpac",
+     "2024-11-20",
+     8.7,
+     10.0
+    ],
+    [
+     "asb",
+     "2024-11-20",
+     8.6,
+     9.75
+    ]
+   ],
+   "final": 10.16,
+   "src": "https://www.interest.co.nz/rural-news/130856/following-another-strong-dairy-auction-westpac-economists-now-have-highest-milk"
+  },
+  {
+   "when": "2025-11",
+   "title": "GDT 9–11 月接连走弱(ANZ 称「走弱趋势」),各行下调",
+   "moves": [
+    [
+     "anz",
+     "2025-11-21",
+     10.0,
+     9.65
+    ],
+    [
+     "nzx",
+     "2025-11-21",
+     null,
+     9.49
+    ],
+    [
+     "bnz",
+     "2025-11-25",
+     10.25,
+     9.5
+    ]
+   ],
+   "final": 9.69,
+   "src": "https://www.ruralnewsgroup.co.nz/dairy-news/dairy-general-news/bnz-economist-says-10-dollar-milk-price-unlikely-2025-26"
+  }
+ ],
+ "stageNote": "开季 = 季前至 8 月底;季中 = 9 月至次年 1 月;季末 = 2 月至 6 月。每段取该机构最后一次预测。interest.co.nz 记录值时点不明,按季末计。",
+ "breakeven": {
+  "v": {
+   "2016/17": [
+    5.28,
+    "est",
+    "DairyNZ Economic Survey 2023-24 表 5.4 每 kgMS 经营成本 4.60 × 1.148(2023/24 盈亏平衡价 ÷ 经营成本)"
+   ],
+   "2017/18": [
+    5.89,
+    "est",
+    "DairyNZ Economic Survey 2023-24 表 5.4 每 kgMS 经营成本 5.13 × 1.148(2023/24 盈亏平衡价 ÷ 经营成本)"
+   ],
+   "2018/19": [
+    5.86,
+    "est",
+    "DairyNZ Economic Survey 2023-24 表 5.4 每 kgMS 经营成本 5.10 × 1.148(2023/24 盈亏平衡价 ÷ 经营成本)"
+   ],
+   "2019/20": [
+    6.28,
+    "est",
+    "DairyNZ Economic Survey 2023-24 表 5.4 每 kgMS 经营成本 5.47 × 1.148(2023/24 盈亏平衡价 ÷ 经营成本)"
+   ],
+   "2020/21": [
+    6.25,
+    "est",
+    "DairyNZ Economic Survey 2023-24 表 5.4 每 kgMS 经营成本 5.44 × 1.148(2023/24 盈亏平衡价 ÷ 经营成本)"
+   ],
+   "2021/22": [
+    7.47,
+    "est",
+    "DairyNZ Economic Survey 2023-24 表 5.4 每 kgMS 经营成本 6.51 × 1.148(2023/24 盈亏平衡价 ÷ 经营成本)"
+   ],
+   "2022/23": [
+    7.85,
+    "est",
+    "DairyNZ Economic Survey 2023-24 表 5.4 每 kgMS 经营成本 6.84 × 1.148(2023/24 盈亏平衡价 ÷ 经营成本)"
+   ],
+   "2023/24": [
+    7.75,
+    "dnz",
+    "https://www.interest.co.nz/rural-news/127016/latest-detailed-analysis-dairynz-shows-its-farmers-earning-well-excess-breakeven"
+   ],
+   "2024/25": [
+    8.29,
+    "dnz",
+    "https://www.dairynz.co.nz/media/kvhdodvx/econ-tracker-quarterly-update-december-2025-v2.pdf"
+   ],
+   "2025/26": [
+    8.42,
+    "dnz",
+    "https://www.dairynz.co.nz/news/dairynz-economic-update-higher-milk-price-but-costs-adding-pressure/"
+   ],
+   "2026/27": [
+    8.79,
+    "fc",
+    "https://www.dairynz.co.nz/news/dairynz-economic-update-higher-milk-price-but-costs-adding-pressure/"
+   ]
+  },
+  "note": "盈亏平衡奶价 = 牧场经营支出 + 折旧 + 利息与地租 + 税 + 家庭生活支出 − 出售牲畜等其他收入,按全国自营牧场平均(DairyNZ Econ Tracker / Economic Survey)。2023/24 起为 DairyNZ 公布值(2026/27 为 6 月预测);2016/17–2022/23 DairyNZ 没有逐季公开,用同口径每 kgMS 经营成本按 2023/24 比例折算,虚线表示估算。"
+ },
+ "futures": {
+  "contract": "MKPU27",
+  "season": "2026/27",
+  "pts": [
+   [
+    "2025-07-28",
+    9.5,
+    "https://www.nzherald.co.nz/the-country/news/nzx-futures-support-10-milk-price-for-2026-season-amid-strong-demand/SVIBC4HWKFFXHLVM44RQXUIICM"
+   ],
+   [
+    "2026-06-08",
+    9.71,
+    "公开报道:NZX 奶价月度更新"
+   ],
+   [
+    "2026-08-13",
+    9.55,
+    "公开报道:NZX 奶价月度更新"
+   ],
+   [
+    "2026-10-05",
+    10.0,
+    "公开报道:NZX 奶价月度更新"
+   ],
+   [
+    "2026-10-07",
+    10.05,
+    "https://dairynews.today/news/nzx_milk_futures_exceed_10_across_three_seasons_6750718.html"
+   ],
+   [
+    "2026-11-30",
+    10.28,
+    "https://www.nzx.com/markets/nzx-dairy-derivatives/quotes/futures/MKP"
+   ],
+   [
+    "2026-12-01",
+    10.33,
+    "https://www.nzx.com/markets/nzx-dairy-derivatives/quotes/futures/MKP"
+   ]
+  ],
+  "next": [
+   [
+    "MKPU28",
+    "2027/28",
+    10.0
+   ],
+   [
+    "MKPU29",
+    "2028/29",
+    9.8
+   ]
+  ],
+  "asof": "2026-12-01",
+  "note": "SGX-NZX 奶价期货(MKP,每张 1,000 kgMS,按 Fonterra 最终奶价现金结算;MKPU27 = 2026/27 季,2027 年 9 月到期)。NZX 网站不提供可下载的逐日历史,这里是 NZX 当日结算价与公开报道里的收盘价节点,之后由每周任务追加。"
+ }
+}

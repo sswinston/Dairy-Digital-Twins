@@ -3,7 +3,7 @@
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: DENY
   Permissions-Policy: camera=(), microphone=(), geolocation=()
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob: https://api.web3forms.com https://formsubmit.co; worker-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'self' https://formsubmit.co; object-src 'none'
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob: https://dairy-weekly-report.elly-winston.workers.dev https://api.web3forms.com https://formsubmit.co; worker-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'self' https://formsubmit.co; object-src 'none'
   Cache-Control: public, max-age=0, must-revalidate
 /data/*
   Cache-Control: no-cache
