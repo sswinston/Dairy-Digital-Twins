@@ -114,18 +114,4 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aidairy.co.nz/zh/report/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aidairy.co.nz/report/"/>
   </url>
-  <url>
-    <loc>https://aidairy.co.nz/guide/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://aidairy.co.nz/guide/"/>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aidairy.co.nz/zh/guide/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://aidairy.co.nz/guide/"/>
-  </url>
-  <url>
-    <loc>https://aidairy.co.nz/zh/guide/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://aidairy.co.nz/guide/"/>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aidairy.co.nz/zh/guide/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://aidairy.co.nz/guide/"/>
-  </url>
 </urlset>
