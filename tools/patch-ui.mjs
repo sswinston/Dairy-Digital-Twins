@@ -19,7 +19,8 @@ for (const f of ['index.html', 'zh/index.html']) {
   // 首页「功能介绍 / Learn more」去掉演示视频卡片(/demo/ 页面保留)
   s = s.replace(/,\{"slug":"demo",[^}]*\}\]/, ']')
   // 首页数位工厂的缩放上限和步长交给 ui-tidy.js(手机竖屏 1–2 倍)
-  rep('缩放上限', 'i[2]/at,', 'i[2]/(window.DDT_P3?DDT_P3.max(at):at),', 'DDT_P3.max(at)')
+  // 缩放上限:打包时变量名会变(i/s…),按正则匹配
+  if (!s.includes('DDT_P3.max(at)')) { const m = s.match(/Math\.max\((\w)\[2\]\/at,/g); if (!m || m.length !== 1) { console.error(`${f}: 找不到或不唯一 —— 缩放上限`); bad = 1 } else s = s.replace(/Math\.max\((\w)\[2\]\/at,/, (_, v) => `Math.max(${v}[2]/(window.DDT_P3?DDT_P3.max(at):at),`) }
   rep('缩放步长', 'p(e,"in"===t?.6:1/.6,', 'var k=window.DDT_P3?DDT_P3.step():.6;p(e,"in"===t?k:1/k,', 'DDT_P3.step()')
   rep('整座工厂视野', 't.hpZoom=function(t){', 't.hpFit=o;t.hpZoom=function(t){', 't.hpFit=o')
   // 打包后 CTX 未定义,「播放导览」会报错停在原地:首页用工厂上下文 Q,数位工厂页直接执行

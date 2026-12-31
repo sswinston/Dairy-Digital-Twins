@@ -18,9 +18,9 @@
 <p class="snap">说明里的数字是 2026-12-31 演示企业的快照,最新数值以页面为准。</p>
 <nav class="toc" aria-label="目录"><a href="#home">首页</a><a href="#fgmp">奶价预测</a><a href="#px">产品价格</a><a href="#price">价格情景</a><a href="#nz">乳业总览</a><a href="#farms">牧场分布</a><a href="#config">数位工厂</a><a href="#path">收益排名</a><a href="#demand">S&amp;OP · 需求计划</a><a href="#prod">S&amp;OP · 生产计划</a><a href="#inv">S&amp;OP · 库存</a><a href="#mrp">S&amp;OP · 物料计划</a><a href="#arch">S&amp;OP · 程序架构</a><a href="#fin">财务</a><a href="#dash">报表</a><a href="#scen">方案对比</a></nav>
 <section><h2 id="home">首页<a href="/zh/#home">打开页面 →</a></h2>
-<details><summary>奶季曲线</summary><p>Fonterra 2025/26 实际收奶 1,571 百万 kgMS(FY26 年报),按 10.75 升/kgMS(全国 2025/26 平均,DairyNZ)折成 kL,按全国月度分布平滑成逐日、再合成 52 周。柱顶的起伏表示 95% 区间:按 DairyNZ 三个奶季各月单产的季节形状差异估算。</p></details>
-<details><summary>价格指数与进口成本对比</summary><p>国际拍卖与现货,折算到中国口岸的完税成本,再对照国内港口现货。</p></details>
-<details><summary>大宗乳品核心品类行情参考表</summary><p>理论完税到港成本 =(国际价 + 海运保费)× 汇率 7.15 ×(1 + 关税)×(1 + 增值税 13%);新西兰原产按零关税。不含港杂、清关和贸易商加价。走势按国际基准最近两期判断。</p></details>
+<details><summary>产品组合 · 奶季分布</summary><p>Fonterra 全国模型(估算):收奶 1,571 百万 kgMS、原奶组分和产能按 FY26 年报与 DairyNZ 校准,各产品产量由优化器按最新 GDT / USDA 价格逐月求解,不是 Fonterra 公布的产量。按各产品含蛋白、含脂折成吨,平滑到每周;前排乳蛋白类、后排乳脂类,全脂类产品两排都有。</p></details>
+<details><summary>价格指数</summary><p>国际拍卖与现货,折算到中国口岸的完税成本,再对照国内港口现货。</p></details>
+<details><summary>大宗乳品行情及进口成本</summary><p>理论完税到港成本 =(国际价 + 海运保费)× 汇率 7.15 ×(1 + 关税)×(1 + 增值税 13%);新西兰原产按零关税。不含港杂、清关和贸易商加价。走势按国际基准最近两期判断。</p></details>
 <details><summary>数位工厂</summary><p>典型深加工工厂:两座干燥塔、Casein 与 MPC 两座蛋白工厂、一座黄油工厂、一座乳铁蛋白工厂,以及配套的多套超滤。拖动设备、点开设备并联一台,或添加新组件,优化器会立即重排产品组合。</p></details></section>
 <section><h2 id="fgmp">奶价预测<a href="/zh/#fgmp">打开页面 →</a></h2>
 <details><summary>Farmgate 奶价预测</summary><p>过去十季的开季预测与最终奶价、本季 Fonterra 每次修订,以及各机构和公式对后市的判断。单位:NZD/kgMS。</p><p>过去 10 季里,7 季奶价明显高于牧场盈亏平衡价(每 kgMS 多 0.5 元以上),最好的是 2024/25(+1.87);2018/19、2022/23、2023/24 只多出 0.49、0.37、0.08,处在亏损边缘。成本一路抬升:盈亏平衡价从 5.28 涨到 2026/27 预测的 8.79。NZX 本季期货 12-01 收在 10.33,比 Fonterra 当前中值 10.10 高 0.23,市场押注下一次还会上调。</p><p>盈亏平衡奶价 = 牧场经营支出 + 折旧 + 利息与地租 + 税 + 家庭生活支出 − 出售牲畜等其他收入,按全国自营牧场平均(DairyNZ Econ Tracker / Economic Survey)。2023/24 起为 DairyNZ 公布值(2026/27 为 6 月预测);2016/17–2022/23 DairyNZ 没有逐季公开,用同口径每 kgMS 经营成本按 2023/24 比例折算,虚线表示估算。 SGX-NZX 奶价期货(MKP,每张 1,000 kgMS,按 Fonterra 最终奶价现金结算;MKPU27 = 2026/27 季,2027 年 9 月到期)。NZX 网站不提供可下载的逐日历史,这里是 NZX 当日结算价与公开报道里的收盘价节点,之后由每周任务追加。</p></details>
